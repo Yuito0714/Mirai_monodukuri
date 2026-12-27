@@ -37,6 +37,7 @@
 - [R027　学祭の試作に使える工作施設と、会場への持ち出し・配布用部品の確認条件](reports/R027.md) · T-06 · 参考資料
 - [R028　二足歩行ロボットの側面動画で、片足と床の隙間が続く時間をどう読むか](reports/R028.md) · T-02 · 参考資料
 - [R029　球の道を次の組に渡すとき、実物に直前2回の記録を添えるか](reports/R029.md) · T-04 · 参考資料
+- [R030　紙カムの型紙を別の環境で印刷するとき、縦横の倍率と端の欠けをどう確かめるか](reports/R030.md) · T-05 · 参考資料
 
 ## R001
 
@@ -675,3 +676,25 @@ T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
 出典　[Exploratorium（2013）｜It Looks Like Fun, But Are They Learning? 冒頭の観察例](https://www.exploratorium.edu/sites/default/files/2023-05/PetrichWilkinsonBevan-2013-ItLooksLikeFun_0.pdf#page=1) / [Exploratorium（2019）｜Tinkering and the Art of the Perfect Example](https://www.exploratorium.edu/tinkering/blogs/tinkering-art-perfect-example) / [Nature Human Behaviour（2019）｜Causal understanding is not necessary for the improvement of culturally evolving technology](https://maximederex.github.io/assets/pdf/derex2019.pdf#page=1) / [Science Advances（2022）｜Technical reasoning bolsters cumulative technological culture through convergent transformations](https://pmc.ncbi.nlm.nih.gov/articles/PMC8890708/)
 
 検索語　球の道 / 引き継ぎ / 見本 / 試行記録 / 途中参加 / 車輪 / 伝達 / transmission chains / Marble Machines
+
+## R030
+
+### [紙カムの型紙を別の環境で印刷するとき、縦横の倍率と端の欠けをどう確かめるか](./reports/R030.md)
+
+[関連をたどる](topics/技術継承.md#r030)
+
+**[詳細レポートを読む](reports/R030.md)**
+
+T-05 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
+
+**資料の内容**　Acrobatの実寸印刷では用紙に収まらない部分が欠けます。キヤノンの機種例ではフチなし印刷で拡大されます。洋裁の型紙には100 mm角を縦横に測る例があります。
+
+**工房での応用案**　試し刷りで四辺と四隅を調べ、実際の型紙でも円板の縦横と穴の印を切る前に確認します。
+
+**注意点**　中央の枠からページ全体の精度は保証できません。印刷後の寸法、加工後の動き、許容差は未確認です。
+
+**次の検証**　同じA4確認用紙を二つの環境で各1枚印刷し、四辺の長さと四隅の欠けを記録します。差があれば設定を一つずつ変えて再測定します。
+
+出典　[Adobe Acrobat｜Adjust page size for printing](https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html) / [キヤノン｜印刷できる範囲（G7030、文書番号100974）](https://faq.canon.jp/app/answers/detail/a_id/100974/~/%E3%80%90%E3%82%A4%E3%83%B3%E3%82%AF%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E3%80%91%E5%8D%B0%E5%88%B7%E3%81%A7%E3%81%8D%E3%82%8B%E7%AF%84%E5%9B%B2-%28g7030%29) / [Sewlore｜How to Print & Assemble PDF Sewing Patterns](https://sewlore.com/pages/printing-assembly)
+
+検索語　紙カム / 型紙 / 印刷倍率 / 実際のサイズ / フチなし / 確認線 / test square / 偏心量
