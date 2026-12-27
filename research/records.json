@@ -1478,5 +1478,61 @@
       "R015": "順番を決める前に、各企画で使える時間帯と設備を絞ります。",
       "R008": "連続6時間の印刷が開室時間に収まる条件を確かめます。"
     }
+  },
+  {
+    "id": "R028",
+    "title": "二足歩行ロボットの側面動画で、片足と床の隙間が続く時間をどう読むか",
+    "task": "T-02",
+    "tags": [
+      "旋回",
+      "片脚支持",
+      "離床",
+      "接地",
+      "側面動画",
+      "コマ間隔",
+      "遮蔽",
+      "toe-off",
+      "frame rate"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-06-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Hanyang ScholarWorks｜A Fast Turning Method for Biped Robots With Foot Slip During Single-Support Phase（抄録）",
+        "url": "https://hanyang.scholarworks.kr/item/493a7311-6fa7-400e-8ea6-3a5b80fe8169"
+      },
+      {
+        "name": "Detecting Toe-Off Events Utilizing a Vision-Based Method（4.2節・図7）",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7514813/"
+      },
+      {
+        "name": "Sensors（2023）｜Comparison of Three Motion Capture-Based Algorithms for Spatiotemporal Gait Characteristics（2.3節）",
+        "url": "https://www.mdpi.com/1424-8220/23/4/2209"
+      },
+      {
+        "name": "Mundtほか（2024）｜Automating Video-Based Two-Dimensional Motion Analysis in Sport?（撮影頻度と検出誤差）",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/sms.14693"
+      }
+    ],
+    "fact": "片脚支持で旋回する研究があります。人の歩行研究では離床後の最初の画像を選ぶ方法と、床に作用する力の変化を基準にする方法があります。",
+    "proposal": "左右の足を同じ時刻に読み、隙間が見え始める時刻と消える時刻をそれぞれ前後のコマで挟みます。",
+    "limit": "120コマ毎秒で連続4コマの隙間を前後の隙間なしで挟む仮定例では25～約41.7ミリ秒です。荷重や滑りは確定できません。",
+    "next": "停止状態で左右の隙間を見分けられるか確かめ、無改造の直進動画を全コマと奇数・偶数コマで読み比べます。",
+    "report": "reports/R028.md",
+    "topic": "技術",
+    "scores": [
+      3,
+      2,
+      2,
+      2,
+      1
+    ],
+    "why": "旋回用の足を作る前に、現行機で片脚支持の候補を撮影できるか、荷重の確認が必要かを判断できます。",
+    "links": {
+      "R003": "支持足を滑らせる案が前提とする片脚支持の候補を探します。",
+      "R016": "上から胴体の向きを読む時刻を側面の着地候補と照合します。",
+      "R021": "往復で横ずれを比べる際に、同じ脚の着地を周期の境界に使えるか確認します。"
+    }
   }
 ]

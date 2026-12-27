@@ -35,6 +35,7 @@
 - [R025　3Dプリント部品の不良が同じプレートに集中するとき、200個分の印刷枠をどう見積もるか](reports/R025.md) · T-04 · 参考資料
 - [R026　二足歩行キットの脚を固定する前に、図を見て左右と向きを確かめる方法](reports/R026.md) · T-04 · 参考資料
 - [R027　学祭の試作に使える工作施設と、会場への持ち出し・配布用部品の確認条件](reports/R027.md) · T-06 · 参考資料
+- [R028　二足歩行ロボットの側面動画で、片足と床の隙間が続く時間をどう読むか](reports/R028.md) · T-02 · 参考資料
 
 ## R001
 
@@ -629,3 +630,25 @@ T-06 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-03-01
 出典　[東京大学ものづくり部門｜相談先・移転・料金表改定](https://www.pjcenter.t.u-tokyo.ac.jp/) / [東京大学ものづくり部門｜アイデア工房の対象・設備](https://www.pjcenter.t.u-tokyo.ac.jp/idea_atelier.html) / [東京大学ものづくり部門｜学生支援実績・ARLISS](https://www.pjcenter.t.u-tokyo.ac.jp/achievement.html) / [東京大学メカノデザイン工房｜利用案内・時間内と時間外](https://www.kobo.mech.t.u-tokyo.ac.jp/?page_id=472) / [東京大学メカノデザイン工房｜設備紹介・3Dプリンター](https://www.kobo.mech.t.u-tokyo.ac.jp/?page_id=69) / [Tokyo Innovation Base｜TIB FABの支援内容・利用事例](https://tib.metro.tokyo.lg.jp/tibfab) / [TIB FAB｜会員規約第4条・第17条](https://tib.metro.tokyo.lg.jp/tibfab/user/terms) / [TIB FAB｜施設マニュアル（2026年6月19日更新、1・4・5頁）](https://tib.metro.tokyo.lg.jp/wp-content/uploads/2026/07/147d4227dc33b66814934f887a387de6.pdf)
 
 検索語　共同利用 / 課外活動 / メカノデザイン工房 / アイデア工房 / TIB / FAB / ARLISS / 3Dプリンタ / 連続運転 / 持ち出し / 量産 / 配布
+
+## R028
+
+### [二足歩行ロボットの側面動画で、片足と床の隙間が続く時間をどう読むか](./reports/R028.md)
+
+[関連をたどる](topics/技術.md#r028)
+
+**[詳細レポートを読む](reports/R028.md)**
+
+T-02 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
+
+**資料の内容**　片脚支持で旋回する研究があります。人の歩行研究では離床後の最初の画像を選ぶ方法と、床に作用する力の変化を基準にする方法があります。
+
+**工房での応用案**　左右の足を同じ時刻に読み、隙間が見え始める時刻と消える時刻をそれぞれ前後のコマで挟みます。
+
+**注意点**　120コマ毎秒で連続4コマの隙間を前後の隙間なしで挟む仮定例では25～約41.7ミリ秒です。荷重や滑りは確定できません。
+
+**次の検証**　停止状態で左右の隙間を見分けられるか確かめ、無改造の直進動画を全コマと奇数・偶数コマで読み比べます。
+
+出典　[Hanyang ScholarWorks｜A Fast Turning Method for Biped Robots With Foot Slip During Single-Support Phase（抄録）](https://hanyang.scholarworks.kr/item/493a7311-6fa7-400e-8ea6-3a5b80fe8169) / [Detecting Toe-Off Events Utilizing a Vision-Based Method（4.2節・図7）](https://pmc.ncbi.nlm.nih.gov/articles/PMC7514813/) / [Sensors（2023）｜Comparison of Three Motion Capture-Based Algorithms for Spatiotemporal Gait Characteristics（2.3節）](https://www.mdpi.com/1424-8220/23/4/2209) / [Mundtほか（2024）｜Automating Video-Based Two-Dimensional Motion Analysis in Sport?（撮影頻度と検出誤差）](https://onlinelibrary.wiley.com/doi/full/10.1111/sms.14693)
+
+検索語　旋回 / 片脚支持 / 離床 / 接地 / 側面動画 / コマ間隔 / 遮蔽 / toe-off / frame rate
