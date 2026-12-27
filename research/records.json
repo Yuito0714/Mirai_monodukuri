@@ -772,5 +772,55 @@
       "R008": "印刷に使える台数と交換待ちを納期の試算に戻します。",
       "R001": "持ち寄り展示に向けた個人試作の機会をどこまで残せるか検討します。"
     }
+  },
+  {
+    "id": "R016",
+    "title": "二足歩行ロボットの旋回を動画で測るときの胴体方位と進路の読み分け",
+    "task": "T-02",
+    "tags": [
+      "二足歩行",
+      "旋回",
+      "動画計測",
+      "Tracker",
+      "視差",
+      "方位角",
+      "横ずれ",
+      "画素"
+    ],
+    "checked": "2026-12-27",
+    "review": "2027-06-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Open Source Physics｜Tracker Help・Calibration Stick",
+        "url": "https://opensourcephysics.github.io/tracker-website/help/stick.html"
+      },
+      {
+        "name": "Open Source Physics｜Tracker Help・Protractor",
+        "url": "https://opensourcephysics.github.io/tracker-website/help/protractor.html"
+      },
+      {
+        "name": "Texas A&M University｜Visual Physics 218・Camera Parallax（実験1）",
+        "url": "https://visual.physics.tamu.edu/Spring_2012_Lab_Experiments/LabManual/Visual_Phys_218_Lab_1_%28rev_2011%29.pdf#page=1"
+      }
+    ],
+    "fact": "動画解析ソフトTrackerは運動面での長さの校正と角度の測定に対応します。大学の視差実験では撮影位置によって尺度の設定だけでは補えない誤差を扱います。",
+    "proposal": "同じ脚の接地ごとに胴体の前後2点を読み、胴体方位と中点の移動方向を別々に示します。",
+    "limit": "仮の読み取り誤差では標点間100画素で始終の方位差に最大約2.29度のずれが生じ得ます。機体の傾きや撮影位置の影響は別に残ります。",
+    "next": "静止した二点の紙片を同じ向きで画面中央と両端に置き、読み直しの差と位置による角度のずれを調べます。",
+    "report": "reports/R016.md",
+    "topic": "技術",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      1
+    ],
+    "why": "足裏を交換する前に、動画から読み取れる向きの変化と横ずれを区別できるか、紙片で確かめられます。",
+    "links": {
+      "R003": "左右反転試験で判定する方位差に、撮影条件と読み取り誤差の確認を加えます。",
+      "R001": "個人試作を展示するときに、機体の矢印と通った道を並べて予想を確かめられます。"
+    }
   }
 ]

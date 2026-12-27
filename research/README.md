@@ -23,6 +23,7 @@
 - [R013　3Dプリントした軸穴の検品と量産に使える良品数の数え方](reports/R013.md) · T-04 · 参考資料
 - [R014　球の道の共同展示で二人が試す順番と役割の決め方](reports/R014.md) · T-04 · 参考資料
 - [R015　自由製作と共同開発が重なる日の3Dプリンタの割り当て](reports/R015.md) · T-01 · 参考資料
+- [R016　二足歩行ロボットの旋回を動画で測るときの胴体方位と進路の読み分け](reports/R016.md) · T-02 · 参考資料
 
 ## R001
 
@@ -353,3 +354,25 @@ T-01 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
 出典　[James Madison University Libraries｜3D Printers](https://www.lib.jmu.edu/makery/3d-printing-modeling/) / [Princeton University StudioLab｜Trainings and Reservations](https://cst.princeton.edu/studiolab/trainings-and-reservations) / [Princeton University StudioLab｜3D Printing](https://cst.princeton.edu/studiolab/equipment/3d-printing) / [Ball State University CAP Fab Lab｜3D Printing Policies and Procedures（2020年秋版、第3節）](https://assets.sites.bsu.edu/wp-content/uploads/sites/26/2020/08/26155734/CAP-Fab-Lab-3D-Printing-Policies-and-Procedures-2020-Fall.pdf#page=2)
 
 検索語　設備予約 / 同時使用 / 先着順 / 3Dプリンタ / 自由製作 / 共同開発 / 待ち時間 / 納期
+
+## R016
+
+### [二足歩行ロボットの旋回を動画で測るときの胴体方位と進路の読み分け](./reports/R016.md)
+
+[関連をたどる](topics/技術.md#r016)
+
+**[詳細レポートを読む](reports/R016.md)**
+
+T-02 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
+
+**資料の内容**　動画解析ソフトTrackerは運動面での長さの校正と角度の測定に対応します。大学の視差実験では撮影位置によって尺度の設定だけでは補えない誤差を扱います。
+
+**工房での応用案**　同じ脚の接地ごとに胴体の前後2点を読み、胴体方位と中点の移動方向を別々に示します。
+
+**注意点**　仮の読み取り誤差では標点間100画素で始終の方位差に最大約2.29度のずれが生じ得ます。機体の傾きや撮影位置の影響は別に残ります。
+
+**次の検証**　静止した二点の紙片を同じ向きで画面中央と両端に置き、読み直しの差と位置による角度のずれを調べます。
+
+出典　[Open Source Physics｜Tracker Help・Calibration Stick](https://opensourcephysics.github.io/tracker-website/help/stick.html) / [Open Source Physics｜Tracker Help・Protractor](https://opensourcephysics.github.io/tracker-website/help/protractor.html) / [Texas A&M University｜Visual Physics 218・Camera Parallax（実験1）](https://visual.physics.tamu.edu/Spring_2012_Lab_Experiments/LabManual/Visual_Phys_218_Lab_1_%28rev_2011%29.pdf#page=1)
+
+検索語　二足歩行 / 旋回 / 動画計測 / Tracker / 視差 / 方位角 / 横ずれ / 画素
