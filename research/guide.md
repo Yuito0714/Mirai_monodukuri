@@ -1,6 +1,6 @@
 # 調査の検索と更新
 
-正本は [records.json](records.json)。[閲覧用一覧](README.md) は自動生成する。GitHub連携のないAIにはJSONを添付する。参照できた版か取得日を示し、取得できない情報は補わない。
+検索用のメタデータは [records.json](records.json)、調査本文は各レコードの report が指す reports/ID.md に保存する。[目次と要約](README.md) は自動生成。添付で渡す場合はJSONと対象本文の両方を添付する。参照できた版か取得日を示し、取得できない情報は補わない。
 
 ## 依頼例
 
@@ -11,6 +11,8 @@
 リポジトリ直下でPython 3.9以上を使う。追加パッケージ不要。複数語はすべてを含む記録を返す。
 
 ```sh
+python3 research/catalog.py --full R001
+python3 research/catalog.py --full NECOM
 python3 research/catalog.py T-03
 python3 research/catalog.py 旋回 摩擦
 python3 research/catalog.py --due 2027-06-01
@@ -29,3 +31,9 @@ python3 research/catalog.py --check
 ```
 
 更新や再調査の自動実行は設定していない。
+
+## 調査本文の書き方
+
+一覧だけを納品しない。問いと結論を冒頭に置き、なぜその判断に至るかを資料ごとに追う。公式紹介から作品、実施報告、別の主体の資料にも進み、公開時期・観測条件・食い違い・未確認点を示す。工房での応用は出典の主張と分け、代替案、採用が難しい条件、試す手順と判定方法を書く。詳しさの見本は [R001](reports/R001.md)。
+
+本文のファイル名と見出し、確認日、末尾の番号付き参照はR001に合わせ、sourcesと同順にする。既存の番号はできる限り保つ。--check は本文と索引の対応を検証する。--build は本文を書き換えない。全文検索は本文中の語も対象。締切、規約、価格は使う前に出典を再確認する。
