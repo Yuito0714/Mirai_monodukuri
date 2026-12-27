@@ -6,6 +6,7 @@
 
 | やりたいこと | 読む・書く場所 |
 |---|---|
+| 外部調査を探す | [調査ノート](research/README.md)・[検索と更新](research/guide.md)・[AI用JSON](research/records.json) |
 | AIに作業を依頼する | [共通指示](AGENTS.md)・[接続と引き継ぎの手順](docs/ai.md) |
 | 共同開発や製作体験を考える | [Project A・B](docs/projects.md) |
 | 新しい題材を提案する | [アイデア帳](docs/ideas.md) |
@@ -16,7 +17,7 @@
 
 ```text
 Yuito0714/Mirai_monodukuri の main から AGENTS.md、docs/context.md、
-TASKS.md、HANDOFF.md を読み、T-03 を進めてください。
+TASKS.md、HANDOFF.md を読み、research/records.json の T-03 の3案を比較してください。
 最初に参照した版とタスクの状態を確認し、既に完了なら重複して作業しないでください。
 書き込み権限がなければ、変更案をファイル別に返してください。
 ```
