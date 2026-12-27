@@ -27,6 +27,13 @@ for r in rows:
         raise ValueError(ident)
     body = (root / r["report"]).read_text(encoding="utf8")
     reports[ident] = body
+    # Reports predating the team template retain their original headings.
+    if ident == "R008" or int(ident[1:]) >= 13:
+        headings = re.findall(r"^## +(.+)$", body, re.M)
+        if (not headings or not re.fullmatch(r"(?:1[.．、]? *)?背景とこの資料の目的", headings[0])
+                or not any("次のアクション" in h for h in headings[1:-1])
+                or "参照資料" not in headings[-1]):
+            raise ValueError(f"{ident}: 背景とこの資料の目的 → 次のアクション → 参照資料 の順に節を設けてください")
     if not body.startswith(f"# {ident}　{r['title']}\n") or not f"資料確認 {r['checked']}" in body:
         raise ValueError(f"{ident}: title/date mismatch")
     for number, source in enumerate(r["sources"], 1):
@@ -132,7 +139,7 @@ if args.build or args.check:
     publish()
     index = root / "README.md"
     links = "\n".join(f"- [{r['id']}　{r['title']}]({r['report']}) · {r['task']} · {r['status']}" for r in rows)
-    doc = "# 外部調査レポート集\n\n[今読む3件と分野別の関連図](brief.md)\n\n各タイトルから調査本文に進めます。下部は検索用の要約です。\n\n[管理手順](guide.md) · [AI用データ](records.json) · [タスク](../TASKS.md)\n\n再確認目安は工房向けの提案日です。企画の採否は未定です。\n\n" + links + "\n\n" + "\n".join(map(render, rows))
+    doc = "# 外部調査レポート集\n\n[今読む3件と分野別の関連図](brief.md)\n\n各タイトルから調査本文に進めます。下部は検索用の要約です。\n\n[管理手順](guide.md) · [執筆テンプレート](report-template.md) · [AI用データ](records.json) · [タスク](../TASKS.md)\n\n再確認目安は工房向けの提案日です。企画の採否は未定です。\n\n" + links + "\n\n" + "\n".join(map(render, rows))
     if args.build:
         index.write_text(doc, encoding="utf8")
     elif doc != index.read_text(encoding="utf8"):
