@@ -36,6 +36,7 @@
 - [R026　二足歩行キットの脚を固定する前に、図を見て左右と向きを確かめる方法](reports/R026.md) · T-04 · 参考資料
 - [R027　学祭の試作に使える工作施設と、会場への持ち出し・配布用部品の確認条件](reports/R027.md) · T-06 · 参考資料
 - [R028　二足歩行ロボットの側面動画で、片足と床の隙間が続く時間をどう読むか](reports/R028.md) · T-02 · 参考資料
+- [R029　球の道を次の組に渡すとき、実物に直前2回の記録を添えるか](reports/R029.md) · T-04 · 参考資料
 
 ## R001
 
@@ -652,3 +653,25 @@ T-02 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
 出典　[Hanyang ScholarWorks｜A Fast Turning Method for Biped Robots With Foot Slip During Single-Support Phase（抄録）](https://hanyang.scholarworks.kr/item/493a7311-6fa7-400e-8ea6-3a5b80fe8169) / [Detecting Toe-Off Events Utilizing a Vision-Based Method（4.2節・図7）](https://pmc.ncbi.nlm.nih.gov/articles/PMC7514813/) / [Sensors（2023）｜Comparison of Three Motion Capture-Based Algorithms for Spatiotemporal Gait Characteristics（2.3節）](https://www.mdpi.com/1424-8220/23/4/2209) / [Mundtほか（2024）｜Automating Video-Based Two-Dimensional Motion Analysis in Sport?（撮影頻度と検出誤差）](https://onlinelibrary.wiley.com/doi/full/10.1111/sms.14693)
 
 検索語　旋回 / 片脚支持 / 離床 / 接地 / 側面動画 / コマ間隔 / 遮蔽 / toe-off / frame rate
+
+## R029
+
+### [球の道を次の組に渡すとき、実物に直前2回の記録を添えるか](./reports/R029.md)
+
+[関連をたどる](topics/教育.md#r029)
+
+**[詳細レポートを読む](reports/R029.md)**
+
+T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
+
+**資料の内容**　科学館には前の人が残した道を直した観察例があります。車輪の実験では、設定と成績を伝えて速度が上がっても予測の得点が伸びない例と、速度だけを伝えて両方が伸びた例があります。
+
+**工房での応用案**　同じ状態の道を見本にし、直前2回の設定と結果を添える場合と、実物だけを渡す場合を比べます。
+
+**注意点**　実験間で問題や伝え方が違います。記録の効果や短い展示での理解度は未確認です。
+
+**次の検証**　部員による初見の引き継ぎを各条件3組ずつ試し、変更前の確認、変更後の予想と結果、交代時間を分けて記録します。
+
+出典　[Exploratorium（2013）｜It Looks Like Fun, But Are They Learning? 冒頭の観察例](https://www.exploratorium.edu/sites/default/files/2023-05/PetrichWilkinsonBevan-2013-ItLooksLikeFun_0.pdf#page=1) / [Exploratorium（2019）｜Tinkering and the Art of the Perfect Example](https://www.exploratorium.edu/tinkering/blogs/tinkering-art-perfect-example) / [Nature Human Behaviour（2019）｜Causal understanding is not necessary for the improvement of culturally evolving technology](https://maximederex.github.io/assets/pdf/derex2019.pdf#page=1) / [Science Advances（2022）｜Technical reasoning bolsters cumulative technological culture through convergent transformations](https://pmc.ncbi.nlm.nih.gov/articles/PMC8890708/)
+
+検索語　球の道 / 引き継ぎ / 見本 / 試行記録 / 途中参加 / 車輪 / 伝達 / transmission chains / Marble Machines

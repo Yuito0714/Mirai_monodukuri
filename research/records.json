@@ -1534,5 +1534,62 @@
       "R016": "上から胴体の向きを読む時刻を側面の着地候補と照合します。",
       "R021": "往復で横ずれを比べる際に、同じ脚の着地を周期の境界に使えるか確認します。"
     }
+  },
+  {
+    "id": "R029",
+    "title": "球の道を次の組に渡すとき、実物に直前2回の記録を添えるか",
+    "task": "T-04",
+    "tags": [
+      "球の道",
+      "引き継ぎ",
+      "見本",
+      "試行記録",
+      "途中参加",
+      "車輪",
+      "伝達",
+      "transmission chains",
+      "Marble Machines"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-06-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Exploratorium（2013）｜It Looks Like Fun, But Are They Learning? 冒頭の観察例",
+        "url": "https://www.exploratorium.edu/sites/default/files/2023-05/PetrichWilkinsonBevan-2013-ItLooksLikeFun_0.pdf#page=1"
+      },
+      {
+        "name": "Exploratorium（2019）｜Tinkering and the Art of the Perfect Example",
+        "url": "https://www.exploratorium.edu/tinkering/blogs/tinkering-art-perfect-example"
+      },
+      {
+        "name": "Nature Human Behaviour（2019）｜Causal understanding is not necessary for the improvement of culturally evolving technology",
+        "url": "https://maximederex.github.io/assets/pdf/derex2019.pdf#page=1"
+      },
+      {
+        "name": "Science Advances（2022）｜Technical reasoning bolsters cumulative technological culture through convergent transformations",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8890708/"
+      }
+    ],
+    "fact": "科学館には前の人が残した道を直した観察例があります。車輪の実験では、設定と成績を伝えて速度が上がっても予測の得点が伸びない例と、速度だけを伝えて両方が伸びた例があります。",
+    "proposal": "同じ状態の道を見本にし、直前2回の設定と結果を添える場合と、実物だけを渡す場合を比べます。",
+    "limit": "実験間で問題や伝え方が違います。記録の効果や短い展示での理解度は未確認です。",
+    "next": "部員による初見の引き継ぎを各条件3組ずつ試し、変更前の確認、変更後の予想と結果、交代時間を分けて記録します。",
+    "report": "reports/R029.md",
+    "topic": "教育",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      1
+    ],
+    "why": "前の組の工夫を残す展示で、記録を更新する手間をかける価値があるかを検討できます。",
+    "links": {
+      "R010": "中央区間の交換後、どの状態を見本として次に残すかを決めます。",
+      "R014": "同じ組の役割交代を固定し、組をまたぐ情報の違いを調べます。",
+      "R020": "案内役の実演をそろえて、前の組から渡す情報だけを変えます。",
+      "R011": "記録の更新と次の組の読み取りが交代時間のどこに入るかを確かめます。"
+    }
   }
 ]
