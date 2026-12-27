@@ -1237,5 +1237,59 @@
       "R012": "紙カムの組立時の確認から、展示中に動作を再開できる条件を考えます。",
       "R011": "係が交代している時間に新しい組を案内できるかを受付の見積もりに反映します。"
     }
+  },
+  {
+    "id": "R024",
+    "title": "影絵の家を大きく映すとき、窓の明かりが残る位置を探す工作",
+    "task": "T-03",
+    "tags": [
+      "影絵",
+      "光源",
+      "半影",
+      "窓幅",
+      "光学",
+      "切り抜き",
+      "Shadows on the Move",
+      "penumbra"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-06-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Exploratorium｜Light Play Studio（Shadows on the Move）",
+        "url": "https://www.exploratorium.edu/tinkering/blog/light-play-studio-tinkering-light-shadow-and-color"
+      },
+      {
+        "name": "米国化学会｜S is for Shadow",
+        "url": "https://www.acs.org/education/whatischemistry/adventures-in-chemistry/science-abc/s-is-for-shadow.html"
+      },
+      {
+        "name": "Exploratorium｜Light and Shadow Starter Cards",
+        "url": "https://www.exploratorium.edu/sites/default/files/files/Tinkering%20Studio%20Light%20and%20Shadow%20Starter%20Cards_English.pdf"
+      },
+      {
+        "name": "メリーランド大学｜E2-23 Umbra and Penumbra – Extended Source",
+        "url": "https://lecdem.physics.umd.edu/e/e2/1525-e2-23.html"
+      }
+    ],
+    "fact": "科学館では光源を前後に動かして影の大きさを変えています。大学の実験では、面で光る箱を球で遮ると光の一部だけが届く半影ができます。",
+    "proposal": "紙の家を動かし、影の大きさと窓の明かりを見比べて、位置や窓幅を選び直す工作を試します。",
+    "limit": "連続した発光面を仮定した計算です。光源全体から光が届く幅がゼロでも、窓が見えなくなるとは限りません。",
+    "next": "同じ照明で4 mm窓を400、200、400 mmの順に置き、外形の戻りと窓の見え方を記録します。200 mmで6 mm窓に替えて比較します。",
+    "report": "reports/R024.md",
+    "topic": "教材",
+    "scores": [
+      2,
+      2,
+      3,
+      2,
+      0
+    ],
+    "why": "手回し劇場に背景を加える前に、位置を変えるだけで遊べるか、窓の切り直しが必要かを調べられます。",
+    "links": {
+      "R004": "紙人形を動かす劇場の背景として、同じ家を近景と遠景に使えるか調べます。",
+      "R007": "窓を自分で作り直した場合と、指示どおりに台を動かした場合を区別します。"
+    }
   }
 ]

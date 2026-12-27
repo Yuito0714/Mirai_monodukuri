@@ -31,6 +31,7 @@
 - [R021　二足歩行ロボットの直進試験で進行方向を反転すると、横ずれの何が分かるか](reports/R021.md) · T-02 · 参考資料
 - [R022　紙カムの型紙を改訂したときに、手元の部品に合う組立説明を選ぶ方法](reports/R022.md) · T-05 · 参考資料
 - [R023　自由製作の展示で作者が席を外すとき、交代した人に何を任せるか](reports/R023.md) · T-01 · 参考資料
+- [R024　影絵の家を大きく映すとき、窓の明かりが残る位置を探す工作](reports/R024.md) · T-03 · 参考資料
 
 ## R001
 
@@ -537,3 +538,25 @@ T-01 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
 出典　[ゲームメーカーズ｜OSAKA INDIE GAMES SUMMIT 2025 現地取材](https://gamemakers.jp/article/2025_10_08_119705/) / [テバサキゲームズ｜制作日記 OIGS2025 出展レポ](https://note.com/tebasakigames/n/ndd82f8d2b9e5) / [Maker Faire Tulsa｜Maker Manual 2024（Breaks）](https://tulsa.makerfaire.com/wp-content/uploads/sites/99/2024/07/Maker_Manual_2024_07312024.pdf#page=6) / [UNICO｜東京ゲームショウ2025に出展しました！](https://unico-inc.jp/game/to-return/blog/?p=29)
 
 検索語　自由製作 / 作者不在 / 離席 / 展示交代 / 試遊 / 出展サポート / OIGS / Maker Faire Tulsa / 見守り / 復帰
+
+## R024
+
+### [影絵の家を大きく映すとき、窓の明かりが残る位置を探す工作](./reports/R024.md)
+
+[関連をたどる](topics/教材.md#r024)
+
+**[詳細レポートを読む](reports/R024.md)**
+
+T-03 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
+
+**資料の内容**　科学館では光源を前後に動かして影の大きさを変えています。大学の実験では、面で光る箱を球で遮ると光の一部だけが届く半影ができます。
+
+**工房での応用案**　紙の家を動かし、影の大きさと窓の明かりを見比べて、位置や窓幅を選び直す工作を試します。
+
+**注意点**　連続した発光面を仮定した計算です。光源全体から光が届く幅がゼロでも、窓が見えなくなるとは限りません。
+
+**次の検証**　同じ照明で4 mm窓を400、200、400 mmの順に置き、外形の戻りと窓の見え方を記録します。200 mmで6 mm窓に替えて比較します。
+
+出典　[Exploratorium｜Light Play Studio（Shadows on the Move）](https://www.exploratorium.edu/tinkering/blog/light-play-studio-tinkering-light-shadow-and-color) / [米国化学会｜S is for Shadow](https://www.acs.org/education/whatischemistry/adventures-in-chemistry/science-abc/s-is-for-shadow.html) / [Exploratorium｜Light and Shadow Starter Cards](https://www.exploratorium.edu/sites/default/files/files/Tinkering%20Studio%20Light%20and%20Shadow%20Starter%20Cards_English.pdf) / [メリーランド大学｜E2-23 Umbra and Penumbra – Extended Source](https://lecdem.physics.umd.edu/e/e2/1525-e2-23.html)
+
+検索語　影絵 / 光源 / 半影 / 窓幅 / 光学 / 切り抜き / Shadows on the Move / penumbra
