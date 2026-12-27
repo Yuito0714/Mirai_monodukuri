@@ -22,6 +22,7 @@
 - [R012　技術継承｜作者の説明なしで紙カムの動きを再現できるか](reports/R012.md) · T-05 · 参考資料
 - [R013　3Dプリントした軸穴の検品と量産に使える良品数の数え方](reports/R013.md) · T-04 · 参考資料
 - [R014　球の道の共同展示で二人が試す順番と役割の決め方](reports/R014.md) · T-04 · 参考資料
+- [R015　自由製作と共同開発が重なる日の3Dプリンタの割り当て](reports/R015.md) · T-01 · 参考資料
 
 ## R001
 
@@ -330,3 +331,25 @@ T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
 出典　[Exploratorium｜Designing with Multiple Interactives: Five Common Pitfalls（論文原稿、7〜8ページ）](https://www.exploratorium.edu/sites/default/files/pdfs/designingwithinteractives.pdf) / [CHI 2021｜Fighting Fires and Powering Steam Locomotives（著者原稿、第3〜5節）](https://strathprints.strath.ac.uk/76354/1/Clarke_etal_CHI2021_Fighting_fires_and_powering_steam_locomotives.pdf#page=4)
 
 検索語　共同展示 / 役割交代 / 同時操作 / 科学館 / 球の道 / 観察 / 干渉
+
+## R015
+
+### [自由製作と共同開発が重なる日の3Dプリンタの割り当て](./reports/R015.md)
+
+[関連をたどる](topics/運営.md#r015)
+
+**[詳細レポートを読む](reports/R015.md)**
+
+T-01 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
+
+**資料の内容**　ジェームズ・マディソン大学は先着順で一人同時に1台までとし、ボール州立大学の2020年秋版は他の希望納期を守れる場合に順序の調整を認めています。
+
+**工房での応用案**　希望が重なったときだけ企画ごとに1台を先に割り当て、自由製作の待ち時間と共同開発の完了時刻を比べます。
+
+**注意点**　2台の仮想例では自由製作の最大待ちは6時間から2時間に縮みますが、共同開発の完了は開始後6時間から10時間に延びます。実際の競合頻度は未確認です。
+
+**次の検証**　共同2件と個人2件を紙に並べ、共同分の希望納期を開始後10時間と8時間に変えて、待ち時間と期限超過を比較します。
+
+出典　[James Madison University Libraries｜3D Printers](https://www.lib.jmu.edu/makery/3d-printing-modeling/) / [Princeton University StudioLab｜Trainings and Reservations](https://cst.princeton.edu/studiolab/trainings-and-reservations) / [Princeton University StudioLab｜3D Printing](https://cst.princeton.edu/studiolab/equipment/3d-printing) / [Ball State University CAP Fab Lab｜3D Printing Policies and Procedures（2020年秋版、第3節）](https://assets.sites.bsu.edu/wp-content/uploads/sites/26/2020/08/26155734/CAP-Fab-Lab-3D-Printing-Policies-and-Procedures-2020-Fall.pdf#page=2)
+
+検索語　設備予約 / 同時使用 / 先着順 / 3Dプリンタ / 自由製作 / 共同開発 / 待ち時間 / 納期

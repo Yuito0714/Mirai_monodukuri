@@ -717,5 +717,60 @@
       "R007": "自分で条件を選んだかを一組の二人それぞれについて確認します。",
       "R011": "組内での役割交代と次の組への引き渡しを別々に測ります。"
     }
+  },
+  {
+    "id": "R015",
+    "title": "自由製作と共同開発が重なる日の3Dプリンタの割り当て",
+    "task": "T-01",
+    "tags": [
+      "設備予約",
+      "同時使用",
+      "先着順",
+      "3Dプリンタ",
+      "自由製作",
+      "共同開発",
+      "待ち時間",
+      "納期"
+    ],
+    "checked": "2026-12-27",
+    "review": "2027-04-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "James Madison University Libraries｜3D Printers",
+        "url": "https://www.lib.jmu.edu/makery/3d-printing-modeling/"
+      },
+      {
+        "name": "Princeton University StudioLab｜Trainings and Reservations",
+        "url": "https://cst.princeton.edu/studiolab/trainings-and-reservations"
+      },
+      {
+        "name": "Princeton University StudioLab｜3D Printing",
+        "url": "https://cst.princeton.edu/studiolab/equipment/3d-printing"
+      },
+      {
+        "name": "Ball State University CAP Fab Lab｜3D Printing Policies and Procedures（2020年秋版、第3節）",
+        "url": "https://assets.sites.bsu.edu/wp-content/uploads/sites/26/2020/08/26155734/CAP-Fab-Lab-3D-Printing-Policies-and-Procedures-2020-Fall.pdf#page=2"
+      }
+    ],
+    "fact": "ジェームズ・マディソン大学は先着順で一人同時に1台までとし、ボール州立大学の2020年秋版は他の希望納期を守れる場合に順序の調整を認めています。",
+    "proposal": "希望が重なったときだけ企画ごとに1台を先に割り当て、自由製作の待ち時間と共同開発の完了時刻を比べます。",
+    "limit": "2台の仮想例では自由製作の最大待ちは6時間から2時間に縮みますが、共同開発の完了は開始後6時間から10時間に延びます。実際の競合頻度は未確認です。",
+    "next": "共同2件と個人2件を紙に並べ、共同分の希望納期を開始後10時間と8時間に変えて、待ち時間と期限超過を比較します。",
+    "report": "reports/R015.md",
+    "topic": "運営",
+    "scores": [
+      3,
+      3,
+      3,
+      3,
+      1
+    ],
+    "why": "設備の利用案をまとめる前に、個人ごとの台数制限で同じ企画が全台を使う場合と、企画単位で順番を回す場合を紙で比較できます。",
+    "links": {
+      "R002": "自由製作枠を残す案に、希望が重なったときの順序を加えます。",
+      "R008": "印刷に使える台数と交換待ちを納期の試算に戻します。",
+      "R001": "持ち寄り展示に向けた個人試作の機会をどこまで残せるか検討します。"
+    }
   }
 ]
