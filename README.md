@@ -2,6 +2,10 @@
 
 メンバーとAIが、同じ資料を読んで作業を引き継ぐための公開ノートです。工房では、作り手自身が技術を磨くことと、子どもたちにものづくりの楽しさを伝えることを大切にしています。
 
+**[最新の厳選記事と分野別の入口](https://github.com/Yuito0714/Mirai_monodukuri/blob/research/live/research/brief.md)** ｜ [この版の厳選記事](research/brief.md)
+
+自動調査の新しい記録は research/live で読めます。main は確認した版を残す場所です。
+
 **[調査本文を読む　自由製作と学祭展示をつなぐUTMCの事例](research/reports/R001.md)** ｜ [全9件の目次](research/README.md)
 
 **初めての方は [工房の活動と検討中の方針](docs/context.md) へ。作業を再開する方は [タスク一覧](TASKS.md) へ。**

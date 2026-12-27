@@ -33,3 +33,5 @@ AGENTS.md、docs/context.md、TASKS.md、HANDOFF.md の順に読み、
 [AI用データ](../research/records.json) から「T-03 の候補と出典」「ミスミは募集中か」を取得させる。初回登録では R004〜R006 の3案と R009 の2026年度募集終了が正解。次年度の公募は推測しない。[検索と更新](../research/guide.md) も参照。
 
 JSONの report は research/ 起点。対象の本文も必ず読む。例として R001 の本文から NECOM と駒場祭展示物の違いを出典付きで説明できるか確認する。JSONだけでは本文の詳細は分からない。
+
+最新調査の依頼では research/live の research/brief.md → topics/ の分野別ページ → reports/ の本文と出典をたどる。main との版の差を明記する。
