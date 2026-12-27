@@ -28,6 +28,7 @@
 - [R018　学祭の機材を借りる場合と部品を割引購入する場合の用途と返却条件](reports/R018.md) · T-06 · 参考資料
 - [R019　脚を選べる二足歩行キットの袋詰めと組立前の左右確認](reports/R019.md) · T-04 · 参考資料
 - [R020　球の道の展示で最初に何を実演するか｜試した回数と工夫の種類の記録](reports/R020.md) · T-04 · 参考資料
+- [R021　二足歩行ロボットの直進試験で進行方向を反転すると、横ずれの何が分かるか](reports/R021.md) · T-02 · 参考資料
 
 ## R001
 
@@ -468,3 +469,25 @@ T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 出典　[Bonawitzほか｜The double-edged sword of pedagogy（2011年、実験1）](https://cocolab.stanford.edu/papers/BonawitzEtAl2011-Cognition.pdf) / [Jeanほか｜Pedagogical Questions Empower Exploration（2019年）](https://escholarship.org/content/qt9pz1p2wh/qt9pz1p2wh_noSplash_7859934f1ce9fba4479bae405e235e1b.pdf) / [Daubertほか｜Pedagogical questions promote causal learning in preschoolers（2020年）](https://www.nature.com/articles/s41598-020-77883-5.pdf)
 
 検索語　実演 / 声かけ / 問いかけ / 自発的探索 / 球の道 / 試行回数 / 操作の種類 / pedagogical / questions / spontaneous / exploration
+
+## R021
+
+### [二足歩行ロボットの直進試験で進行方向を反転すると、横ずれの何が分かるか](./reports/R021.md)
+
+[関連をたどる](topics/技術.md#r021)
+
+**[詳細レポートを読む](reports/R021.md)**
+
+T-02 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
+
+**資料の内容**　受動歩行機の旋回実験では坂の傾きと左右の足の設定がともに変わる条件があります。車輪式ロボットの試験では、一方向で相殺する誤差を逆回りで検出しています。
+
+**工房での応用案**　無改造機を両端から前進させ、出発時の機体から見た左を正として、往路と復路の横ずれの平均と差の半分を求めます。
+
+**注意点**　向きを変えて符号が変わる成分には撮影位置や発進時のずれも含まれます。床の影響と機体の組立誤差はこの試験だけでは特定できません。
+
+**次の検証**　紙片で左右の符号を確かめ、無改造で往・復・復・往と復・往・往・復の計8走を試し、時刻、前進量、横ずれ、方位差、未完走を記録します。
+
+出典　[Hyodoほか｜Outdoor Environments Walking by Biped Passive Dynamic Walker with Constraint Mechanism（2010年、6.3節）](https://www.fujipress.jp/main/wp-content/themes/Fujipress/phyosetsu.php?ppno=ROBOT002200030015#page=1) / [Borenstein・Feng｜UMBmark（1994年12月、3.2〜3.4節）](https://websites.umich.edu/~ykoren/uploads/Umbmark.pdf#page=13) / [米国国立標準技術研究所｜Bias caused by instrument drift](https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc3312.htm) / [米国国立標準技術研究所｜Drift](https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc453.htm)
+
+検索語　二足歩行 / 直進 / 横ずれ / 床勾配 / 往復 / 旋回 / 受動歩行 / UMBmark / ABBA / linear / drift
