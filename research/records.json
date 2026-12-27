@@ -671,5 +671,51 @@
       "R008": "検品後の使用可能数と手作業時間を200台分の試算に反映します。",
       "R012": "試験片の条件と途中の動作確認を残すと、別の作り手も同じ基準で検品できます。"
     }
+  },
+  {
+    "id": "R014",
+    "title": "球の道の共同展示で二人が試す順番と役割の決め方",
+    "task": "T-04",
+    "tags": [
+      "共同展示",
+      "役割交代",
+      "同時操作",
+      "科学館",
+      "球の道",
+      "観察",
+      "干渉"
+    ],
+    "checked": "2026-12-27",
+    "review": "2027-04-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Exploratorium｜Designing with Multiple Interactives: Five Common Pitfalls（論文原稿、7〜8ページ）",
+        "url": "https://www.exploratorium.edu/sites/default/files/pdfs/designingwithinteractives.pdf"
+      },
+      {
+        "name": "CHI 2021｜Fighting Fires and Powering Steam Locomotives（著者原稿、第3〜5節）",
+        "url": "https://strathprints.strath.ac.uk/76354/1/Clarke_etal_CHI2021_Fighting_fires_and_powering_steam_locomotives.pdf#page=4"
+      }
+    ],
+    "fact": "砂の回転盤では互いの模様を消す干渉が観察され、消防展示では異なる操作を交代して助け合う様子が報告されています。",
+    "proposal": "球の道で一人が中央を変え、相手が放球と到達点の確認を担当してから交代します。",
+    "limit": "展示ごとに目標も観察条件も異なり、工房で役割交代が有効かは未検証です。",
+    "next": "部員の二人組で自由操作と役割交代の順序を入れ替え、二人とも変更を選べたか、走行中に道が動いたか、交代に何秒かかったかを記録します。",
+    "report": "reports/R014.md",
+    "topic": "教育",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      1
+    ],
+    "why": "共同展示の試作時に、一人が放球だけで終わる場合や、相手の変更で比較できなくなる場面を調べられます。",
+    "links": {
+      "R010": "中央の交換板を二人で試す場合の操作順を比較します。",
+      "R007": "自分で条件を選んだかを一組の二人それぞれについて確認します。",
+      "R011": "組内での役割交代と次の組への引き渡しを別々に測ります。"
+    }
   }
 ]

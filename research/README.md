@@ -21,6 +21,7 @@
 - [R011　学祭の受付｜整理券を配っても残る待ち時間を測る](reports/R011.md) · T-04 · 参考資料
 - [R012　技術継承｜作者の説明なしで紙カムの動きを再現できるか](reports/R012.md) · T-05 · 参考資料
 - [R013　3Dプリントした軸穴の検品と量産に使える良品数の数え方](reports/R013.md) · T-04 · 参考資料
+- [R014　球の道の共同展示で二人が試す順番と役割の決め方](reports/R014.md) · T-04 · 参考資料
 
 ## R001
 
@@ -307,3 +308,25 @@ T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
 出典　[Applied Sciences｜Investigations on Factors Affecting 3D-Printed Holes Dimensional Accuracy and Repeatability](https://www.mdpi.com/2076-3417/13/1/41) / [Polymers｜Overview and Comparison of PLA Filaments Commercially Available in Europe for FFF Technology](https://www.mdpi.com/2073-4360/15/14/3065) / [Prusa｜Elephant foot compensation](https://help.prusa3d.com/article/elephant-foot-compensation_114487) / [Prusa｜Modeling with 3D printing in mind](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135?product=prusaslicer)
 
 検索語　軸穴 / 穴径 / はめあい / 嵌合 / 検品 / 3Dプリンタ / 初層補正 / ピンゲージ / 手直し / 良品率
+
+## R014
+
+### [球の道の共同展示で二人が試す順番と役割の決め方](./reports/R014.md)
+
+[関連をたどる](topics/教育.md#r014)
+
+**[詳細レポートを読む](reports/R014.md)**
+
+T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
+
+**資料の内容**　砂の回転盤では互いの模様を消す干渉が観察され、消防展示では異なる操作を交代して助け合う様子が報告されています。
+
+**工房での応用案**　球の道で一人が中央を変え、相手が放球と到達点の確認を担当してから交代します。
+
+**注意点**　展示ごとに目標も観察条件も異なり、工房で役割交代が有効かは未検証です。
+
+**次の検証**　部員の二人組で自由操作と役割交代の順序を入れ替え、二人とも変更を選べたか、走行中に道が動いたか、交代に何秒かかったかを記録します。
+
+出典　[Exploratorium｜Designing with Multiple Interactives: Five Common Pitfalls（論文原稿、7〜8ページ）](https://www.exploratorium.edu/sites/default/files/pdfs/designingwithinteractives.pdf) / [CHI 2021｜Fighting Fires and Powering Steam Locomotives（著者原稿、第3〜5節）](https://strathprints.strath.ac.uk/76354/1/Clarke_etal_CHI2021_Fighting_fires_and_powering_steam_locomotives.pdf#page=4)
+
+検索語　共同展示 / 役割交代 / 同時操作 / 科学館 / 球の道 / 観察 / 干渉
