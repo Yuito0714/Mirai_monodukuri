@@ -20,6 +20,7 @@
 - [R010　学祭の共同展示｜一人が一つの区間を作る球の道](reports/R010.md) · T-04 · 参考資料
 - [R011　学祭の受付｜整理券を配っても残る待ち時間を測る](reports/R011.md) · T-04 · 参考資料
 - [R012　技術継承｜作者の説明なしで紙カムの動きを再現できるか](reports/R012.md) · T-05 · 参考資料
+- [R013　3Dプリントした軸穴の検品と量産に使える良品数の数え方](reports/R013.md) · T-04 · 参考資料
 
 ## R001
 
@@ -284,3 +285,25 @@ T-05 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 出典　[OSHWA｜Best Practices for Open Source Hardware 1.0](https://oshwa.org/resources/sharing-best-practices/) / [OSHWA｜Certification Process – Documentation](https://certification.oshwa.org/process/documentation.html) / [OpenFlexure｜Manual microscope](https://build2.openflexure.org/openflexure-microscope/master/manual_microscope.html) / [OpenFlexure｜Configure and test your printer](https://build2.openflexure.org/openflexure-microscope/master/manual_microscope/test_your_printer.html)
 
 検索語　再現試験 / 手順書 / 部品表 / BOM / OpenFlexure / OSHWA / 紙カム / 試験片
+
+## R013
+
+### [3Dプリントした軸穴の検品と量産に使える良品数の数え方](./reports/R013.md)
+
+[関連をたどる](topics/技術.md#r013)
+
+**[詳細レポートを読む](reports/R013.md)**
+
+T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
+
+**資料の内容**　傾斜穴の試験では全て設計径を下回りましたが、鉛直穴や別のPLA試験片では設計径を上回る例もあります。形状と測定方法が異なります。
+
+**工房での応用案**　軸の通過と組立後の動作を確認し、初回合格と手直し後の合格を分けて数えます。
+
+**注意点**　穴径と手直し時間は仮定値です。必要な回転範囲と許容できる横ずれは未確定です。
+
+**次の検証**　対象の軸と動作条件を決め、穴径3条件の小片を位置を入れ替えて比較します。実部品3プレートで初回合格数と追加作業時間を測ります。
+
+出典　[Applied Sciences｜Investigations on Factors Affecting 3D-Printed Holes Dimensional Accuracy and Repeatability](https://www.mdpi.com/2076-3417/13/1/41) / [Polymers｜Overview and Comparison of PLA Filaments Commercially Available in Europe for FFF Technology](https://www.mdpi.com/2073-4360/15/14/3065) / [Prusa｜Elephant foot compensation](https://help.prusa3d.com/article/elephant-foot-compensation_114487) / [Prusa｜Modeling with 3D printing in mind](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135?product=prusaslicer)
+
+検索語　軸穴 / 穴径 / はめあい / 嵌合 / 検品 / 3Dプリンタ / 初層補正 / ピンゲージ / 手直し / 良品率

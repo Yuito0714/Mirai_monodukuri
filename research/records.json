@@ -615,5 +615,61 @@
     "report": "reports/R012.md",
     "checked": "2026-12-27",
     "status": "参考資料"
+  },
+  {
+    "id": "R013",
+    "title": "3Dプリントした軸穴の検品と量産に使える良品数の数え方",
+    "task": "T-04",
+    "tags": [
+      "軸穴",
+      "穴径",
+      "はめあい",
+      "嵌合",
+      "検品",
+      "3Dプリンタ",
+      "初層補正",
+      "ピンゲージ",
+      "手直し",
+      "良品率"
+    ],
+    "checked": "2026-12-27",
+    "review": "2027-04-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Applied Sciences｜Investigations on Factors Affecting 3D-Printed Holes Dimensional Accuracy and Repeatability",
+        "url": "https://www.mdpi.com/2076-3417/13/1/41"
+      },
+      {
+        "name": "Polymers｜Overview and Comparison of PLA Filaments Commercially Available in Europe for FFF Technology",
+        "url": "https://www.mdpi.com/2073-4360/15/14/3065"
+      },
+      {
+        "name": "Prusa｜Elephant foot compensation",
+        "url": "https://help.prusa3d.com/article/elephant-foot-compensation_114487"
+      },
+      {
+        "name": "Prusa｜Modeling with 3D printing in mind",
+        "url": "https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135?product=prusaslicer"
+      }
+    ],
+    "fact": "傾斜穴の試験では全て設計径を下回りましたが、鉛直穴や別のPLA試験片では設計径を上回る例もあります。形状と測定方法が異なります。",
+    "proposal": "軸の通過と組立後の動作を確認し、初回合格と手直し後の合格を分けて数えます。",
+    "limit": "穴径と手直し時間は仮定値です。必要な回転範囲と許容できる横ずれは未確定です。",
+    "next": "対象の軸と動作条件を決め、穴径3条件の小片を位置を入れ替えて比較します。実部品3プレートで初回合格数と追加作業時間を測ります。",
+    "report": "reports/R013.md",
+    "topic": "技術",
+    "scores": [
+      3,
+      3,
+      3,
+      2,
+      1
+    ],
+    "why": "量産の試算に先立ち、手直しで使える部品と追加作業を数えると、予備の必要数に応じて作業時間を比較できます。",
+    "links": {
+      "R008": "検品後の使用可能数と手作業時間を200台分の試算に反映します。",
+      "R012": "試験片の条件と途中の動作確認を残すと、別の作り手も同じ基準で検品できます。"
+    }
   }
 ]
