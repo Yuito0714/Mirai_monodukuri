@@ -822,5 +822,62 @@
       "R003": "左右反転試験で判定する方位差に、撮影条件と読み取り誤差の確認を加えます。",
       "R001": "個人試作を展示するときに、機体の矢印と通った道を並べて予想を確かめられます。"
     }
+  },
+  {
+    "id": "R017",
+    "title": "定規の音を変える工作で、固定位置を自分で決めて試せるか",
+    "task": "T-03",
+    "tags": [
+      "音",
+      "振動",
+      "定規",
+      "片持ちばり",
+      "周波数",
+      "音の高さ",
+      "触覚",
+      "固定位置",
+      "cantilever",
+      "pitch"
+    ],
+    "checked": "2026-12-27",
+    "review": "2027-06-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Science Learning Hub｜Oro – making sounds（Activity 1）",
+        "url": "https://www.sciencelearn.org.nz/te-mataiaho/year-1/oro-making-sounds"
+      },
+      {
+        "name": "Biophysical Society｜Sound & Pitch（実験1・注1、2、2025年）",
+        "url": "https://www.biophysics.org/Portals/0/BPSAssets/Education/Documents/BPS_LessonPlan_SoundPitch_Mar2025_sm.pdf?Page=1#page=2"
+      },
+      {
+        "name": "Huntほか｜BioResources 8巻1号、115–129頁（式3・表2、2013年）",
+        "url": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_08_1_115_Hunt_ZGF_Cantilever_Beam_Bending_MDF_3244.pdf#page=3"
+      },
+      {
+        "name": "Sensational Science｜Science of Hearing・Good Vibrations（24頁）",
+        "url": "https://www.scdi.org.uk/wp-content/uploads/Sensational-Science.pdf#page=24"
+      }
+    ],
+    "fact": "定規の突き出しを短くすると音が高くなる教材例があります。机の振動に触れる活動もありますが、調律アプリでは音の高さを特定できなかった例があります。",
+    "proposal": "机の縁に合わせる紙の目盛りを作り、同じ定規の突き出しを変えます。聞き比べと、目や手で振動を確かめる活動を選べるようにします。",
+    "limit": "120 mmから80 mmに縮めたときの一次固有振動数の比2.25倍は理想条件での予測です。聞こえる音や机の揺れがこの比になる保証はありません。",
+    "next": "部員が120 mmと80 mmを毎回固定し直し、順序を入れ替えて計6組12回を試します。聞き分け、振動の有無、固定のずれを別々に記録します。",
+    "report": "reports/R017.md",
+    "topic": "教材",
+    "scores": [
+      2,
+      2,
+      3,
+      2,
+      0
+    ],
+    "why": "音を扱う新しい工作を候補に加える前に、机や固定具を共用しても毎回同じ違いを示せるかを確認できます。",
+    "links": {
+      "R005": "振動を絵に残す案と、音や机の動きで確かめる案で、参加者が変えられる条件を比べます。",
+      "R007": "指示された聞き比べと、自分で目盛りを決めて試す行動を分けて集計します。",
+      "R010": "次の組のために基準位置へ戻す時間を、球の道の基準板交換と同じ区切りで測れます。"
+    }
   }
 ]

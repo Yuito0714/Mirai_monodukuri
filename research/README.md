@@ -24,6 +24,7 @@
 - [R014　球の道の共同展示で二人が試す順番と役割の決め方](reports/R014.md) · T-04 · 参考資料
 - [R015　自由製作と共同開発が重なる日の3Dプリンタの割り当て](reports/R015.md) · T-01 · 参考資料
 - [R016　二足歩行ロボットの旋回を動画で測るときの胴体方位と進路の読み分け](reports/R016.md) · T-02 · 参考資料
+- [R017　定規の音を変える工作で、固定位置を自分で決めて試せるか](reports/R017.md) · T-03 · 参考資料
 
 ## R001
 
@@ -376,3 +377,25 @@ T-02 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 出典　[Open Source Physics｜Tracker Help・Calibration Stick](https://opensourcephysics.github.io/tracker-website/help/stick.html) / [Open Source Physics｜Tracker Help・Protractor](https://opensourcephysics.github.io/tracker-website/help/protractor.html) / [Texas A&M University｜Visual Physics 218・Camera Parallax（実験1）](https://visual.physics.tamu.edu/Spring_2012_Lab_Experiments/LabManual/Visual_Phys_218_Lab_1_%28rev_2011%29.pdf#page=1)
 
 検索語　二足歩行 / 旋回 / 動画計測 / Tracker / 視差 / 方位角 / 横ずれ / 画素
+
+## R017
+
+### [定規の音を変える工作で、固定位置を自分で決めて試せるか](./reports/R017.md)
+
+[関連をたどる](topics/教材.md#r017)
+
+**[詳細レポートを読む](reports/R017.md)**
+
+T-03 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
+
+**資料の内容**　定規の突き出しを短くすると音が高くなる教材例があります。机の振動に触れる活動もありますが、調律アプリでは音の高さを特定できなかった例があります。
+
+**工房での応用案**　机の縁に合わせる紙の目盛りを作り、同じ定規の突き出しを変えます。聞き比べと、目や手で振動を確かめる活動を選べるようにします。
+
+**注意点**　120 mmから80 mmに縮めたときの一次固有振動数の比2.25倍は理想条件での予測です。聞こえる音や机の揺れがこの比になる保証はありません。
+
+**次の検証**　部員が120 mmと80 mmを毎回固定し直し、順序を入れ替えて計6組12回を試します。聞き分け、振動の有無、固定のずれを別々に記録します。
+
+出典　[Science Learning Hub｜Oro – making sounds（Activity 1）](https://www.sciencelearn.org.nz/te-mataiaho/year-1/oro-making-sounds) / [Biophysical Society｜Sound & Pitch（実験1・注1、2、2025年）](https://www.biophysics.org/Portals/0/BPSAssets/Education/Documents/BPS_LessonPlan_SoundPitch_Mar2025_sm.pdf?Page=1#page=2) / [Huntほか｜BioResources 8巻1号、115–129頁（式3・表2、2013年）](https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_08_1_115_Hunt_ZGF_Cantilever_Beam_Bending_MDF_3244.pdf#page=3) / [Sensational Science｜Science of Hearing・Good Vibrations（24頁）](https://www.scdi.org.uk/wp-content/uploads/Sensational-Science.pdf#page=24)
+
+検索語　音 / 振動 / 定規 / 片持ちばり / 周波数 / 音の高さ / 触覚 / 固定位置 / cantilever / pitch
