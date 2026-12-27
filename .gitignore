@@ -1,0 +1,9 @@
+# ローカル専用の情報
+.env
+.env.*
+*.pem
+*.key
+/private/
+/local/
+.DS_Store
+__pycache__/
