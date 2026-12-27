@@ -1,22 +1,26 @@
-# 外部調査ノート
+# 外部調査レポート集
+
+各タイトルから調査本文に進めます。下部は検索用の要約です。
 
 [管理手順](guide.md) · [AI用データ](records.json) · [タスク](../TASKS.md)
 
 再確認目安は工房向けの提案日です。企画の採否は未定です。
 
-- [R001　自由製作を学祭の展示につなぐ](#r001) · T-01 · 参考資料
-- [R002　分野別の小グループと共有設備](#r002) · T-01 · 参考資料
-- [R003　片脚支持時の滑りを使った旋回](#r003) · T-02 · 参考資料
-- [R004　交換カムで動きを描く手回し劇場](#r004) · T-03 · 参考資料
-- [R005　偏心モータの軌跡で描く模様](#r005) · T-03 · 参考資料
-- [R006　高さを予想するループコース](#r006) · T-03 · 参考資料
-- [R007　体験の質を行動で観察する](#r007) · T-04 · 参考資料
-- [R008　印刷原価と人の拘束時間を分ける](#r008) · T-04 · 参考資料
-- [R009　ミスミ学生ものづくり支援｜2026年度](#r009) · T-06 · 募集終了
+- [R001　自由製作を学祭へつなぐまで｜UTMCの活動・作品・記録を追う](reports/R001.md) · T-01 · 参考資料
+- [R002　ロ技研はどうやって個人製作と大会チームを両立しているか](reports/R002.md) · T-01 · 参考資料
+- [R003　二足歩行の旋回｜支持足を滑らせるか、次の一歩を変えるか](reports/R003.md) · T-02 · 参考資料
+- [R004　交換カムの手回し劇場｜動きと造形をつなぐ30分](reports/R004.md) · T-03 · 参考資料
+- [R005　振動ロボット｜機体を共有して一人ずつ違う絵を作れるか](reports/R005.md) · T-03 · 参考資料
+- [R006　ループコース｜完走に必要な高さを来場者と探る](reports/R006.md) · T-03 · 参考資料
+- [R007　製作体験の評価｜完成率から見えない試行錯誤を記録する](reports/R007.md) · T-04 · 参考資料
+- [R008　3Dプリント原価と納期｜200台への拡大を試算する](reports/R008.md) · T-04 · 参考資料
+- [R009　ミスミ学生ものづくり支援｜応募条件と持ち帰り教材の制約](reports/R009.md) · T-06 · 募集終了
 
 ## R001
 
-### 自由製作を学祭の展示につなぐ
+### [自由製作を学祭へつなぐまで｜UTMCの活動・作品・記録を追う](./reports/R001.md)
+
+**[詳細レポートを読む](reports/R001.md)**
 
 T-01 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
@@ -28,13 +32,15 @@ T-01 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
 **次の検証**　2回試行し、作品を見せた人数と次に一緒に作る約束が生まれた件数を記録。
 
-出典　[東大マイコンクラブ｜UTMCとは](https://www.utmc.or.jp/)
+出典　[東大マイコンクラブ｜UTMCとは](https://www.utmc.or.jp/) / [UTMC｜活動成果とソフトウェア](https://www.utmc.or.jp/software) / [UTMC｜歴史年表](https://www.utmc.or.jp/history) / [UTMC｜入部希望の方](https://www.utmc.or.jp/newcomer.html) / [UTmap｜2025年4月9日更新の団体情報](https://campus-map.jp/ut/club/114/) / [ut.code();｜2026年11月23日 駒場祭報告](https://utcode.net/articles/2026/11-23_komabafestival/) / [ロ技研｜活動紹介](https://www.rogiken.org/activity/)
 
-検索語　運営 / 自由製作 / 新歓 / 五月祭 / 駒場祭 / LT
+検索語　運営 / 自由製作 / 新歓 / 五月祭 / 駒場祭 / LT / UTMC / 部誌 / 展示
 
 ## R002
 
-### 分野別の小グループと共有設備
+### [ロ技研はどうやって個人製作と大会チームを両立しているか](./reports/R002.md)
+
+**[詳細レポートを読む](reports/R002.md)**
 
 T-01 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
@@ -46,13 +52,15 @@ T-01 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
 **次の検証**　次回の共同作業前に、使用予定を重ねて競合する時間帯を調べる。
 
-出典　[東京科学大学サークル紹介｜ロボット技術研究会](https://www.isct-se-students.jp/clubs/t01)
+出典　[東京科学大学サークル紹介｜ロボット技術研究会](https://www.isct-se-students.jp/clubs/t01) / [ロ技研公式｜活動目的・年間行事・設備](https://www.rogiken.org/activity/) / [2025年度新歓｜研究室の選択と新設](https://www.rogiken.org/shinkan/2025/ssr_laboratory.html) / [2025年度新歓｜参加の入口](https://www.rogiken.org/shinkan/2025/welcome_events.html)
 
 検索語　運営 / 研究室 / プロジェクト / 設備 / 3Dプリンタ / ロ技研
 
 ## R003
 
-### 片脚支持時の滑りを使った旋回
+### [二足歩行の旋回｜支持足を滑らせるか、次の一歩を変えるか](./reports/R003.md)
+
+**[詳細レポートを読む](reports/R003.md)**
 
 T-02 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
@@ -64,13 +72,15 @@ T-02 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
 **次の検証**　まず1周期を撮影。回転が起きる区間があれば左右を入れ替え、方位変化の符号・前進距離・転倒数を記録。
 
-出典　[Hanyang ScholarWorks｜A Fast Turning Method for Biped Robots With Foot Slip During Single-Support Phase（抄録）](https://hanyang.scholarworks.kr/item/493a7311-6fa7-400e-8ea6-3a5b80fe8169)
+出典　[Hanyang ScholarWorks｜A Fast Turning Method for Biped Robots With Foot Slip During Single-Support Phase（抄録）](https://hanyang.scholarworks.kr/item/493a7311-6fa7-400e-8ea6-3a5b80fe8169) / [Aldebaran｜NAO 1.14.5 歩行と相対着地点](https://doc.aldebaran.com/1-14/naoqi/motion/control-walk.html)
 
-検索語　A / 二足歩行 / 旋回 / ヨー / 摩擦 / 足裏 / slip
+検索語　A / 二足歩行 / 旋回 / ヨー / 摩擦 / 足裏 / slip / 着地点 / 支持脚
 
 ## R004
 
-### 交換カムで動きを描く手回し劇場
+### [交換カムの手回し劇場｜動きと造形をつなぐ30分](./reports/R004.md)
+
+**[詳細レポートを読む](reports/R004.md)**
 
 T-03 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
@@ -82,13 +92,15 @@ T-03 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
 **次の検証**　紙製の偏心円と二山カムを同じ軸で交換。1回転の上下動の回数と引っ掛かりを記録。
 
-出典　[Exploratorium｜Cardboard Automata](https://www.exploratorium.edu/tinkering/projects/cardboard-automata)
+出典　[Exploratorium｜Cardboard Automata](https://www.exploratorium.edu/tinkering/projects/cardboard-automata) / [Exploratorium｜Cardboard Automata 制作ガイド pp.3–6](https://www.exploratorium.edu/sites/default/files/tinkering/files/Instructions/cardboard_automata_guide_final_screen.pdf) / [Exploratorium｜支援の手引き](https://www.exploratorium.edu/sites/default/files/files/facilitation_field_guide.pdf)
 
 検索語　B / 新企画 / 工作 / 教材 / カム / リンク / からくり / automata
 
 ## R005
 
-### 偏心モータの軌跡で描く模様
+### [振動ロボット｜機体を共有して一人ずつ違う絵を作れるか](./reports/R005.md)
+
+**[詳細レポートを読む](reports/R005.md)**
 
 T-03 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
@@ -100,13 +112,15 @@ T-03 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
 **次の検証**　部員の試作でペン間隔だけを2条件に変え、同じ時間・紙で各3回描き、軌跡の幅のばらつきを比較。
 
-出典　[Exploratorium｜Scribbling Machines](https://www.exploratorium.edu/tinkering/projects/scribbling-machines)
+出典　[Exploratorium｜Scribbling Machines](https://www.exploratorium.edu/tinkering/projects/scribbling-machines) / [Exploratorium｜Scribbling Machines 制作ガイド pp.2–4](https://www.exploratorium.edu/sites/default/files/pdfs/scribbling_machines.pdf) / [Science Buddies｜Junkbots 授業案](https://www.sciencebuddies.org/teacher-resources/lesson-plans/junkbots?from=Blog)
 
 検索語　B / 新企画 / 工作 / 教材 / 振動 / お絵描き / 偏心モータ
 
 ## R006
 
-### 高さを予想するループコース
+### [ループコース｜完走に必要な高さを来場者と探る](./reports/R006.md)
+
+**[詳細レポートを読む](reports/R006.md)**
 
 T-03 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
@@ -118,13 +132,15 @@ T-03 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
 **次の検証**　最初は固定ループ1個。押さずに離し、高さ3条件で各5回、完走数と失速位置を記録。
 
-出典　[Science Buddies｜Build a Marble Roller Coaster](https://www.sciencebuddies.org/stem-activities/marble-roller-coaster)
+出典　[Science Buddies｜Build a Marble Roller Coaster](https://www.sciencebuddies.org/stem-activities/marble-roller-coaster) / [Science Buddies｜ループの実験手順 9–14](https://www.sciencebuddies.org/science-fair-projects/project-ideas/Phys_p036/physics/marble-roller-coaster-loop-the-loop) / [Science Buddies｜エネルギーの実験課題](https://www.sciencebuddies.org/science-fair-projects/project-ideas/Phys_p037/physics/roller-coaster-marbles-converting-potential-energy-to-kinetic-energy?fave=no)
 
 検索語　B / 新企画 / 工作 / 教材 / 重力 / エネルギー / ビー玉 / コース
 
 ## R007
 
-### 体験の質を行動で観察する
+### [製作体験の評価｜完成率から見えない試行錯誤を記録する](./reports/R007.md)
+
+**[詳細レポートを読む](reports/R007.md)**
 
 T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
@@ -136,13 +152,15 @@ T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
 **次の検証**　模擬体験を2人で観察し、判断が割れた場面からチェック項目を直す。
 
-出典　[Exploratorium｜Learning Dimensions of Making and Tinkering](https://www.exploratorium.edu/sites/default/files/files/Learning%20Dimensions%20of%20Making%20and%20Tinkering.pdf#page=1)
+出典　[Exploratorium｜Learning Dimensions of Making and Tinkering](https://www.exploratorium.edu/sites/default/files/files/Learning%20Dimensions%20of%20Making%20and%20Tinkering.pdf#page=1) / [Exploratorium｜Facilitation Field Guide](https://www.exploratorium.edu/sites/default/files/files/facilitation_field_guide.pdf) / [Exploratorium｜学習と支援の枠組み](https://www.exploratorium.edu/tinkering/our-work/learning-and-facilitation-frameworks)
 
 検索語　B / 教育 / 評価 / 試行錯誤 / 学祭 / 体験 / 観察
 
 ## R008
 
-### 印刷原価と人の拘束時間を分ける
+### [3Dプリント原価と納期｜200台への拡大を試算する](./reports/R008.md)
+
+**[詳細レポートを読む](reports/R008.md)**
 
 T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
@@ -154,13 +172,15 @@ T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 
 **次の検証**　同じ部品を1プレート分試し、材料g、機械時間、手作業分、不良数、良品数を実測。
 
-出典　[Prusa Research｜3D Printing Price Calculator](https://blog.prusa3d.com/3d-printing-price-calculator_38905/)
+出典　[Prusa Research｜3D Printing Price Calculator](https://blog.prusa3d.com/3d-printing-price-calculator_38905/) / [Prusa｜原価の計算例とリスク](https://blog.prusa3d.com/how-to-calculate-printing-costs_38650/)
 
 検索語　B / 原価 / 会計 / 量産 / 3Dプリンタ / 人時 / 生産
 
 ## R009
 
-### ミスミ学生ものづくり支援｜2026年度
+### [ミスミ学生ものづくり支援｜応募条件と持ち帰り教材の制約](./reports/R009.md)
+
+**[詳細レポートを読む](reports/R009.md)**
 
 T-06 · 募集終了 · 確認 2026-12-27 · 再確認目安 2027-09-01
 
@@ -168,10 +188,10 @@ T-06 · 募集終了 · 確認 2026-12-27 · 再確認目安 2027-09-01
 
 **工房での応用案**　試作機で使う機械部品を候補にし、通常価格と支援利用時の自己負担を分けて比較する。
 
-**注意点**　現金給付ではない。次年度の日程、工房の応募資格、販売用製品への利用可否は未確認。
+**注意点**　学校所属の教職員管理者が必要。営利利用、第三者への譲渡・転売は禁止。持ち帰り品に使えると仮定しない。
 
 **次の検証**　次回の要項で対象団体・用途・提出資料を確認。採択前の予算は通常価格で組む。
 
-出典　[ミスミグループ本社｜2026年度公募開始](https://www.misumi.co.jp/news/news_261007) / [支援概要・割引前の上限](https://www.misumi.co.jp/csr/st-project/about/) / [応募要項](https://www.misumi.co.jp/csr/st-project/entry/)
+出典　[ミスミグループ本社｜2026年度公募開始](https://www.misumi.co.jp/news/news_261007) / [支援概要・割引前の上限](https://www.misumi.co.jp/csr/st-project/about/) / [応募要項](https://www.misumi.co.jp/csr/st-project/entry/) / [ミスミ｜2025年度の選考結果と商品提供](https://www.misumi.co.jp/news/news_260107)
 
 検索語　A / 部品 / 協賛 / 資金調達 / 割引 / 公募 / ミスミ / MISUMI
