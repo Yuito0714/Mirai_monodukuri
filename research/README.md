@@ -34,6 +34,7 @@
 - [R024　影絵の家を大きく映すとき、窓の明かりが残る位置を探す工作](reports/R024.md) · T-03 · 参考資料
 - [R025　3Dプリント部品の不良が同じプレートに集中するとき、200個分の印刷枠をどう見積もるか](reports/R025.md) · T-04 · 参考資料
 - [R026　二足歩行キットの脚を固定する前に、図を見て左右と向きを確かめる方法](reports/R026.md) · T-04 · 参考資料
+- [R027　学祭の試作に使える工作施設と、会場への持ち出し・配布用部品の確認条件](reports/R027.md) · T-06 · 参考資料
 
 ## R001
 
@@ -606,3 +607,25 @@ T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
 出典　[Agrawalaほか｜Designing Effective Step-By-Step Assembly Instructions（2003年、図2）](https://graphics.stanford.edu/papers/assembly_instructions/assembly.pdf) / [Heiser・Tversky｜Arrows in Comprehending and Producing Mechanical Diagrams（2006年）](https://pubmed.ncbi.nlm.nih.gov/21702825/) / [Martin｜Usability of Pictorial Toy Assembly Instructions for Young Children（2007年、本文177–178頁付近）](https://vtechworks.lib.vt.edu/bitstream/handle/10919/26237/Martin_Usability_of_Toy_Assembly_Instructions.pdf?isAllowed=y&sequence=1#page=190)
 
 検索語　説明図 / 矢印 / 左右 / 前後 / 自己修正 / 組立手順 / pictorial / assembly / instructions / action / diagrams / Martin / Agrawala
+
+## R027
+
+### [学祭の試作に使える工作施設と、会場への持ち出し・配布用部品の確認条件](./reports/R027.md)
+
+[関連をたどる](topics/支援.md#r027)
+
+**[詳細レポートを読む](reports/R027.md)**
+
+T-06 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-03-01
+
+**資料の内容**　東大は課外活動の相談先にメカノデザイン工房を挙げています。TIB FABは申告した試作・検証に用途を限り、施設管理品の持ち出しを禁じています。
+
+**工房での応用案**　脚の試作、展示機の搬出、機材の借用、配布用の製作、来場者の入室を別々に判定します。
+
+**注意点**　東大での学祭向け量産や配布、昼休みをまたぐ連続運転の可否は未確認です。開室時間は予約枠を保証しません。
+
+**次の検証**　同じ脚部品を使う5場面を紙に書き、根拠と保留理由を照合します。連続6時間の印刷を昼休みの扱いを変えて日程に置きます。
+
+出典　[東京大学ものづくり部門｜相談先・移転・料金表改定](https://www.pjcenter.t.u-tokyo.ac.jp/) / [東京大学ものづくり部門｜アイデア工房の対象・設備](https://www.pjcenter.t.u-tokyo.ac.jp/idea_atelier.html) / [東京大学ものづくり部門｜学生支援実績・ARLISS](https://www.pjcenter.t.u-tokyo.ac.jp/achievement.html) / [東京大学メカノデザイン工房｜利用案内・時間内と時間外](https://www.kobo.mech.t.u-tokyo.ac.jp/?page_id=472) / [東京大学メカノデザイン工房｜設備紹介・3Dプリンター](https://www.kobo.mech.t.u-tokyo.ac.jp/?page_id=69) / [Tokyo Innovation Base｜TIB FABの支援内容・利用事例](https://tib.metro.tokyo.lg.jp/tibfab) / [TIB FAB｜会員規約第4条・第17条](https://tib.metro.tokyo.lg.jp/tibfab/user/terms) / [TIB FAB｜施設マニュアル（2026年6月19日更新、1・4・5頁）](https://tib.metro.tokyo.lg.jp/wp-content/uploads/2026/07/147d4227dc33b66814934f887a387de6.pdf)
+
+検索語　共同利用 / 課外活動 / メカノデザイン工房 / アイデア工房 / TIB / FAB / ARLISS / 3Dプリンタ / 連続運転 / 持ち出し / 量産 / 配布
