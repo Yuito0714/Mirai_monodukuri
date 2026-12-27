@@ -19,6 +19,7 @@
 - [R009　ミスミ学生ものづくり支援｜応募条件と持ち帰り教材の制約](reports/R009.md) · T-06 · 募集終了
 - [R010　学祭の共同展示｜一人が一つの区間を作る球の道](reports/R010.md) · T-04 · 参考資料
 - [R011　学祭の受付｜整理券を配っても残る待ち時間を測る](reports/R011.md) · T-04 · 参考資料
+- [R012　技術継承｜作者の説明なしで紙カムの動きを再現できるか](reports/R012.md) · T-05 · 参考資料
 
 ## R001
 
@@ -261,3 +262,25 @@ T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
 出典　[札幌市青少年科学館｜受付方法の案内](https://www.ssc.slp.or.jp/news/single/74) / [同館｜2027年1月の工作室](https://www.ssc.slp.or.jp/event/single/333) / [千葉市科学館｜変身サイコロ](https://www.kagakukanq.com/events/%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E3%81%AB%E3%82%88%E3%82%8B%E7%A7%91%E5%AD%A6%E5%B7%A5%E4%BD%9C%E4%BD%93%E9%A8%93%E3%80%8C%E5%A4%89%E8%BA%AB%E3%82%B5%E3%82%A4%E3%82%B3%E3%83%AD) / [鹿児島市立科学館｜工作ラボ](https://www.k-kagaku.jp/event-everyday) / [名古屋市科学館｜紀要第51号「科学館における発券システムの再構築について」](https://www.ncsm.city.nagoya.jp/visit/visitors_guide/kiyou_no51_allpage.pdf#page=44)
 
 検索語　整理券 / 受付 / 待ち時間 / 入替 / 混雑 / 工作教室 / 欠席
+
+## R012
+
+### [技術継承｜作者の説明なしで紙カムの動きを再現できるか](./reports/R012.md)
+
+[関連をたどる](topics/技術継承.md#r012)
+
+**[詳細レポートを読む](reports/R012.md)**
+
+T-05 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
+
+**資料の内容**　OSHWAの推奨資料と認証案内では手順説明の位置づけが違う。OpenFlexureの手動型は本体造形の前に約5gの試験造形を置く。
+
+**工房での応用案**　紙カムの部品表に中間の動作確認を足し、作者不在で組立、交換、復帰を試す。
+
+**注意点**　資料の充実と再現率の因果は未確認。組立済み部品からの成功は加工の再現を意味しない。
+
+**次の検証**　基準機で縦棒の復帰と偏心円の動きを確認し、同じ部品一式と手順一枚を初見の作り手に渡す。
+
+出典　[OSHWA｜Best Practices for Open Source Hardware 1.0](https://oshwa.org/resources/sharing-best-practices/) / [OSHWA｜Certification Process – Documentation](https://certification.oshwa.org/process/documentation.html) / [OpenFlexure｜Manual microscope](https://build2.openflexure.org/openflexure-microscope/master/manual_microscope.html) / [OpenFlexure｜Configure and test your printer](https://build2.openflexure.org/openflexure-microscope/master/manual_microscope/test_your_printer.html)
+
+検索語　再現試験 / 手順書 / 部品表 / BOM / OpenFlexure / OSHWA / 紙カム / 試験片

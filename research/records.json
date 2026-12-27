@@ -560,5 +560,60 @@
     "report": "reports/R011.md",
     "checked": "2026-12-27",
     "status": "参考資料"
+  },
+  {
+    "title": "技術継承｜作者の説明なしで紙カムの動きを再現できるか",
+    "task": "T-05",
+    "topic": "技術継承",
+    "tags": [
+      "再現試験",
+      "手順書",
+      "部品表",
+      "BOM",
+      "OpenFlexure",
+      "OSHWA",
+      "紙カム",
+      "試験片"
+    ],
+    "review": "2027-06-01",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      1
+    ],
+    "why": "引き継ぎ資料に何を加えるかを、次の作り手が最初に止まった工程から決められる。基準機の試作が先。",
+    "fact": "OSHWAの推奨資料と認証案内では手順説明の位置づけが違う。OpenFlexureの手動型は本体造形の前に約5gの試験造形を置く。",
+    "proposal": "紙カムの部品表に中間の動作確認を足し、作者不在で組立、交換、復帰を試す。",
+    "limit": "資料の充実と再現率の因果は未確認。組立済み部品からの成功は加工の再現を意味しない。",
+    "next": "基準機で縦棒の復帰と偏心円の動きを確認し、同じ部品一式と手順一枚を初見の作り手に渡す。",
+    "links": {
+      "R004": "偏心量と上下動を照合できる紙カムを最初の再現課題にする",
+      "R001": "作者以外が展示を復旧できるかを工程ごとに試す",
+      "R008": "小片での事前確認が一枚分の再造形をどれだけ防ぐか測る"
+    },
+    "sources": [
+      {
+        "name": "OSHWA｜Best Practices for Open Source Hardware 1.0",
+        "url": "https://oshwa.org/resources/sharing-best-practices/"
+      },
+      {
+        "name": "OSHWA｜Certification Process – Documentation",
+        "url": "https://certification.oshwa.org/process/documentation.html"
+      },
+      {
+        "name": "OpenFlexure｜Manual microscope",
+        "url": "https://build2.openflexure.org/openflexure-microscope/master/manual_microscope.html"
+      },
+      {
+        "name": "OpenFlexure｜Configure and test your printer",
+        "url": "https://build2.openflexure.org/openflexure-microscope/master/manual_microscope/test_your_printer.html"
+      }
+    ],
+    "id": "R012",
+    "report": "reports/R012.md",
+    "checked": "2026-12-27",
+    "status": "参考資料"
   }
 ]
