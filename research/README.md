@@ -18,6 +18,7 @@
 - [R008　3Dプリント原価と納期｜200台への拡大を試算する](reports/R008.md) · T-04 · 参考資料
 - [R009　ミスミ学生ものづくり支援｜応募条件と持ち帰り教材の制約](reports/R009.md) · T-06 · 募集終了
 - [R010　学祭の共同展示｜一人が一つの区間を作る球の道](reports/R010.md) · T-04 · 参考資料
+- [R011　学祭の受付｜整理券を配っても残る待ち時間を測る](reports/R011.md) · T-04 · 参考資料
 
 ## R001
 
@@ -238,3 +239,25 @@ T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 出典　[Exploratorium｜Marble Machines](https://www.exploratorium.edu/tinkering/projects/marble-machines) / [同館｜運営者向け補足 p.3](https://www.exploratorium.edu/sites/default/files/tinkering/files/Instructions/marblemachines_activity-guide.pdf) / [Science Buddies｜Build a Paper Roller Coaster](https://www.sciencebuddies.org/stem-activities/paper-roller-coaster?from=YouTube)
 
 検索語　学祭 / 共同製作 / 紙工作 / ビー玉 / 展示 / 待ち時間
+
+## R011
+
+### [学祭の受付｜整理券を配っても残る待ち時間を測る](./reports/R011.md)
+
+[関連をたどる](topics/運営.md#r011)
+
+**[詳細レポートを読む](reports/R011.md)**
+
+T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
+
+**資料の内容**　札幌・千葉は配布時点の異なる工作例を掲載。鹿児島は工作の受付終了を設定。名古屋はオンライン購入後も入館に列が残ったと報告した。
+
+**工房での応用案**　同じ到着順で随時受付と時刻券を比較し、列・再集合後の遅れ・再試行の機会を別々に数える。
+
+**注意点**　科学館の定員は学祭に移せない。入館の調査は工作台での効果を測っていない。
+
+**次の検証**　紙の6組で8分間隔と10分間隔を再現し、復旧が4分延びたときの最終終了と最大遅れを比べる。
+
+出典　[札幌市青少年科学館｜受付方法の案内](https://www.ssc.slp.or.jp/news/single/74) / [同館｜2027年1月の工作室](https://www.ssc.slp.or.jp/event/single/333) / [千葉市科学館｜変身サイコロ](https://www.kagakukanq.com/events/%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E3%81%AB%E3%82%88%E3%82%8B%E7%A7%91%E5%AD%A6%E5%B7%A5%E4%BD%9C%E4%BD%93%E9%A8%93%E3%80%8C%E5%A4%89%E8%BA%AB%E3%82%B5%E3%82%A4%E3%82%B3%E3%83%AD) / [鹿児島市立科学館｜工作ラボ](https://www.k-kagaku.jp/event-everyday) / [名古屋市科学館｜紀要第51号「科学館における発券システムの再構築について」](https://www.ncsm.city.nagoya.jp/visit/visitors_guide/kiyou_no51_allpage.pdf#page=44)
+
+検索語　整理券 / 受付 / 待ち時間 / 入替 / 混雑 / 工作教室 / 欠席
