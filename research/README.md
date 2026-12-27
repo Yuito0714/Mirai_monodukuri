@@ -25,6 +25,7 @@
 - [R015　自由製作と共同開発が重なる日の3Dプリンタの割り当て](reports/R015.md) · T-01 · 参考資料
 - [R016　二足歩行ロボットの旋回を動画で測るときの胴体方位と進路の読み分け](reports/R016.md) · T-02 · 参考資料
 - [R017　定規の音を変える工作で、固定位置を自分で決めて試せるか](reports/R017.md) · T-03 · 参考資料
+- [R018　学祭の機材を借りる場合と部品を割引購入する場合の用途と返却条件](reports/R018.md) · T-06 · 参考資料
 
 ## R001
 
@@ -399,3 +400,25 @@ T-03 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 出典　[Science Learning Hub｜Oro – making sounds（Activity 1）](https://www.sciencelearn.org.nz/te-mataiaho/year-1/oro-making-sounds) / [Biophysical Society｜Sound & Pitch（実験1・注1、2、2025年）](https://www.biophysics.org/Portals/0/BPSAssets/Education/Documents/BPS_LessonPlan_SoundPitch_Mar2025_sm.pdf?Page=1#page=2) / [Huntほか｜BioResources 8巻1号、115–129頁（式3・表2、2013年）](https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_08_1_115_Hunt_ZGF_Cantilever_Beam_Bending_MDF_3244.pdf#page=3) / [Sensational Science｜Science of Hearing・Good Vibrations（24頁）](https://www.scdi.org.uk/wp-content/uploads/Sensational-Science.pdf#page=24)
 
 検索語　音 / 振動 / 定規 / 片持ちばり / 周波数 / 音の高さ / 触覚 / 固定位置 / cantilever / pitch
+
+## R018
+
+### [学祭の機材を借りる場合と部品を割引購入する場合の用途と返却条件](./reports/R018.md)
+
+[関連をたどる](topics/支援.md#r018)
+
+**[詳細レポートを読む](reports/R018.md)**
+
+T-06 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
+
+**資料の内容**　北陽電機の大会向け貸与とTFabWorksの道場向け貸与は、対象と紛失時の扱いが異なります。道場向けは他用途に事前の書面許諾が必要です。ミスミの2026年度要項は割引購入品の第三者譲渡を禁じています。
+
+**工房での応用案**　学祭で使う物を返却する機材、工房に残す部品、参加者に渡す物に分け、支援がなくても成立する案を用意します。
+
+**注意点**　各制度の比較資料です。工房の利用資格、学祭利用の許可、貸出在庫、次年度の公募日程は確認できていません。
+
+**次の検証**　模擬の機材カード10組で、欠品と組み違いを各1件入れ、総数確認と組別照合での見落としと所要時間を比べます。
+
+出典　[北陽電機｜NHK学生ロボコン応援プログラム（2021年6月4日）](https://www.hokuyo-aut.co.jp/topics/detail.php?id=123) / [Maquinista｜NHK学生ロボコン2026 結果報告＆総括（2026年7月16日）](https://maquinista.rogiken.org/2026/07/16/nhk%E5%AD%A6%E7%94%9F%E3%83%AD%E3%83%9C%E3%82%B3%E3%83%B32026-%E7%B5%90%E6%9E%9C%E5%A0%B1%E5%91%8A%EF%BC%86%E7%B7%8F%E6%8B%AC/) / [CoderDojo Japan｜Kata 道場向け支援の一覧](https://coderdojo.jp/kata) / [TFabWorks｜CoderDojo向け製品無償レンタルプログラム](https://tfabworks.com/coderdojo-rental/) / [TFabWorks｜学校関係者・ICT支援員向け評価機無料レンタルサービス](https://tfabworks.com/rental/) / [ダイセン電子工業｜ロボット無料貸出サービス](https://www.daisendenshi.com/robot/lending/) / [ミスミグループ本社｜2026年度公募開始](https://www.misumi.co.jp/news/news_261007) / [ミスミグループ本社｜応募要項・注意事項](https://www.misumi.co.jp/csr/st-project/entry/)
+
+検索語　貸与 / 返却 / 譲渡 / 目的外利用 / 部品支援 / 北陽電機 / Maquinista / CoderDojo / TFabWorks / ダイセン電子工業 / ミスミ
