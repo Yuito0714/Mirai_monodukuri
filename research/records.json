@@ -1291,5 +1291,61 @@
       "R004": "紙人形を動かす劇場の背景として、同じ家を近景と遠景に使えるか調べます。",
       "R007": "窓を自分で作り直した場合と、指示どおりに台を動かした場合を区別します。"
     }
+  },
+  {
+    "id": "R025",
+    "title": "3Dプリント部品の不良が同じプレートに集中するとき、200個分の印刷枠をどう見積もるか",
+    "task": "T-04",
+    "tags": [
+      "量産",
+      "同時不良",
+      "全損",
+      "良品率",
+      "納期",
+      "二項分布",
+      "片側信頼上限",
+      "逐次印刷",
+      "予備枠"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-04-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Prusa｜Sequential printing",
+        "url": "https://help.prusa3d.com/article/sequential-printing_124589?product=mk3"
+      },
+      {
+        "name": "Prusa｜Cancel Object",
+        "url": "https://help.prusa3d.com/article/cancel-object-mk4-s-mk3-9-s-xl-core-one-gen-2-mini_648856?product=mk4"
+      },
+      {
+        "name": "NIST｜Binomial Distribution",
+        "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda366i.htm"
+      },
+      {
+        "name": "NIST Dataplot｜Exact Binomial",
+        "url": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbino.htm"
+      }
+    ],
+    "fact": "Prusaは一つの部品の失敗が周囲に及ぶ場合と、残りを印刷できる場合を説明しています。二項分布を使うには、何を独立な試行とみなせるかを決めます。",
+    "proposal": "平均良品率90％、23枚で200個が揃う確率は部品ごとに独立なら94.6％、各プレートが全数合格か全損なら80.7％です。20枚の検品後に残りの印刷枠を見直す案です。",
+    "limit": "両方とも仮定です。3枚で全損がなくても長期の全損率は絞り込めません。検品や交換に時間がかかると最短30時間を超えます。",
+    "next": "同じ部品を3枚印刷し、配置、全停止と個別中止、使用可能数、検品終了時刻を記録します。20枚終了時の在庫を仮定して追加枠を比較します。",
+    "report": "reports/R025.md",
+    "topic": "生産",
+    "scores": [
+      3,
+      3,
+      3,
+      2,
+      1
+    ],
+    "why": "量産案で最後の2台分を他の製作に回せるか、検品後の不足数と残り時間から検討できます。",
+    "links": {
+      "R008": "毎回9個を確保できる試算に、不良が集中する場合の不足と再印刷を加えます。",
+      "R013": "手直し後に再検査を通った部品だけを初回合格に加えます。",
+      "R015": "最終回の空き枠をいつ個人製作に開放できるかを比較します。"
+    }
   }
 ]

@@ -32,6 +32,7 @@
 - [R022　紙カムの型紙を改訂したときに、手元の部品に合う組立説明を選ぶ方法](reports/R022.md) · T-05 · 参考資料
 - [R023　自由製作の展示で作者が席を外すとき、交代した人に何を任せるか](reports/R023.md) · T-01 · 参考資料
 - [R024　影絵の家を大きく映すとき、窓の明かりが残る位置を探す工作](reports/R024.md) · T-03 · 参考資料
+- [R025　3Dプリント部品の不良が同じプレートに集中するとき、200個分の印刷枠をどう見積もるか](reports/R025.md) · T-04 · 参考資料
 
 ## R001
 
@@ -560,3 +561,25 @@ T-03 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
 出典　[Exploratorium｜Light Play Studio（Shadows on the Move）](https://www.exploratorium.edu/tinkering/blog/light-play-studio-tinkering-light-shadow-and-color) / [米国化学会｜S is for Shadow](https://www.acs.org/education/whatischemistry/adventures-in-chemistry/science-abc/s-is-for-shadow.html) / [Exploratorium｜Light and Shadow Starter Cards](https://www.exploratorium.edu/sites/default/files/files/Tinkering%20Studio%20Light%20and%20Shadow%20Starter%20Cards_English.pdf) / [メリーランド大学｜E2-23 Umbra and Penumbra – Extended Source](https://lecdem.physics.umd.edu/e/e2/1525-e2-23.html)
 
 検索語　影絵 / 光源 / 半影 / 窓幅 / 光学 / 切り抜き / Shadows on the Move / penumbra
+
+## R025
+
+### [3Dプリント部品の不良が同じプレートに集中するとき、200個分の印刷枠をどう見積もるか](./reports/R025.md)
+
+[関連をたどる](topics/生産.md#r025)
+
+**[詳細レポートを読む](reports/R025.md)**
+
+T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
+
+**資料の内容**　Prusaは一つの部品の失敗が周囲に及ぶ場合と、残りを印刷できる場合を説明しています。二項分布を使うには、何を独立な試行とみなせるかを決めます。
+
+**工房での応用案**　平均良品率90％、23枚で200個が揃う確率は部品ごとに独立なら94.6％、各プレートが全数合格か全損なら80.7％です。20枚の検品後に残りの印刷枠を見直す案です。
+
+**注意点**　両方とも仮定です。3枚で全損がなくても長期の全損率は絞り込めません。検品や交換に時間がかかると最短30時間を超えます。
+
+**次の検証**　同じ部品を3枚印刷し、配置、全停止と個別中止、使用可能数、検品終了時刻を記録します。20枚終了時の在庫を仮定して追加枠を比較します。
+
+出典　[Prusa｜Sequential printing](https://help.prusa3d.com/article/sequential-printing_124589?product=mk3) / [Prusa｜Cancel Object](https://help.prusa3d.com/article/cancel-object-mk4-s-mk3-9-s-xl-core-one-gen-2-mini_648856?product=mk4) / [NIST｜Binomial Distribution](https://www.itl.nist.gov/div898/handbook/eda/section3/eda366i.htm) / [NIST Dataplot｜Exact Binomial](https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbino.htm)
+
+検索語　量産 / 同時不良 / 全損 / 良品率 / 納期 / 二項分布 / 片側信頼上限 / 逐次印刷 / 予備枠
