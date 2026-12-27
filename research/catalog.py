@@ -46,6 +46,8 @@ def render(r):
 
 ### [{r['title']}](./{r['report']})
 
+[関連をたどる](topics/{r['topic']}.md#{r['id'].lower()})
+
 **[詳細レポートを読む]({r['report']})**
 
 {r['task']} · {r['status']} · 確認 {r['checked']} · 再確認目安 {r['review']}
@@ -63,10 +65,74 @@ def render(r):
 検索語　{' / '.join(r['tags'])}
 """
 
+def publish():
+    by_id = {r["id"]: r for r in rows}
+    edges = {k: {} for k in by_id}
+    groups = {}
+    for r in rows:
+        key = r['id']
+        topic = r['topic']
+        if not re.fullmatch(r'[一-龥ぁ-んァ-ヶA-Za-z0-9ー]+', topic) or not r['why'].strip():
+            raise ValueError(key)
+        groups.setdefault(topic, []).append(r)
+        s = r["scores"]
+        if len(s) != 5 or any(type(n) is not int or not 0 <= n <= 3 for n in s):
+            raise ValueError(key)
+        r['_rank'] = sum(n*w for n,w in zip(s,[4,3,2,2,3]))
+        for other, reason in r['links'].items():
+            if other not in edges or other == key or other in edges[key] or not reason.strip():
+                raise ValueError((key,other))
+            edges[key][other] = edges[other][key] = reason
+
+    def save(path, lines):
+        path = root / path
+        content = '\n'.join(lines).rstrip() + '\n'
+        if args.build:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(content, encoding="utf8")
+        elif path.read_text(encoding="utf8") != content:
+            raise SystemExit(f"{path} を再生成してください")
+
+    def link(r, prefix=''):
+        return f"[{r['id']}　{r['title']}]({prefix}{r['report']})"
+
+    def rank(r):
+        return r['_rank'], r['checked'], r['id']
+
+    selected = []
+    topics = set()
+    for r in sorted(rows, key=rank, reverse=True):
+        if r['_rank'] < 27 or r['status'] != '参考資料' or r['topic'] in topics or r['scores'][2] < 2:
+            continue
+        selected.append(r)
+        topics.add(r['topic'])
+        if len(selected) == 3:
+            break
+    lines = ["# 工房でいま読む資料", "", f"全{len(rows)}件から分野別に最大3件。最新の資料確認日 {max(r['checked'] for r in rows)}。点数は工房向けの暫定評価。", ""]
+    if not selected:
+        lines += ["該当なし。分野別に全件を確認できます。", ""]
+    for i,r in enumerate(selected,1):
+        lines += [f"## {i}　{link(r)}", "",r['why'], "", "**次の一手**　"+r['next'], "",f"[関連を読む](topics/{r['topic']}.md#{r['id'].lower()}) · {r['_rank']}/42", ""]
+    lines += ["## 分野から探す", ""]
+    for name, subset in groups.items():
+        lines.append(f"- [{name}（{len(subset)}件）](topics/{name}.md)")
+        detail = [f"# {name}｜関連資料", "", "[注目記事](../brief.md) · [全件](../README.md) · [選定方法](../guide.md)", ""]
+        for r in sorted(subset,key=rank,reverse=True):
+            detail += ["## "+r["id"], "",link(r,'../'), "",r["why"], "",f"{r['status']} · {r['checked']} · {r['_rank']}/42 · 内訳 "+' / '.join(map(str,r['scores'])), ""]
+            for other,why in edges[r["id"]].items():
+                z = by_id[other]
+                detail.append(f"- {why} → [{other} {z['title']}]({z['topic']}.md#{other.lower()})")
+            detail.append("")
+        save(f"topics/{name}.md",detail)
+    save("brief.md", lines+["","[全件と出典](README.md) · [選定方法](guide.md)"])
+    for r in rows:
+        r.pop('_rank')
+
 if args.build or args.check:
+    publish()
     index = root / "README.md"
     links = "\n".join(f"- [{r['id']}　{r['title']}]({r['report']}) · {r['task']} · {r['status']}" for r in rows)
-    doc = "# 外部調査レポート集\n\n各タイトルから調査本文に進めます。下部は検索用の要約です。\n\n[管理手順](guide.md) · [AI用データ](records.json) · [タスク](../TASKS.md)\n\n再確認目安は工房向けの提案日です。企画の採否は未定です。\n\n" + links + "\n\n" + "\n".join(map(render, rows))
+    doc = "# 外部調査レポート集\n\n[今読む3件と分野別の関連図](brief.md)\n\n各タイトルから調査本文に進めます。下部は検索用の要約です。\n\n[管理手順](guide.md) · [AI用データ](records.json) · [タスク](../TASKS.md)\n\n再確認目安は工房向けの提案日です。企画の採否は未定です。\n\n" + links + "\n\n" + "\n".join(map(render, rows))
     if args.build:
         index.write_text(doc, encoding="utf8")
     elif doc != index.read_text(encoding="utf8"):
