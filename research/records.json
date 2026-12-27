@@ -1123,5 +1123,62 @@
       "R003": "左右の部品を反転する試験に先立ち、無改造のまま出発方向を反転します。",
       "R016": "胴体の前後二点から、横ずれと方位差を別々に読みます。"
     }
+  },
+  {
+    "id": "R022",
+    "title": "紙カムの型紙を改訂したときに、手元の部品に合う組立説明を選ぶ方法",
+    "task": "T-05",
+    "tags": [
+      "紙カム",
+      "改訂",
+      "旧版",
+      "型紙",
+      "組立説明",
+      "互換性",
+      "Prusa MINI+",
+      "Z-carriage versions",
+      "Camera Module 3",
+      "固定リンク"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-06-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Prusa｜Original Prusa MINI+ kit assembly（2025年3月25日版、51〜54ページ）",
+        "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf#page=51"
+      },
+      {
+        "name": "Raspberry Pi｜Camera Module 3 quick start guide",
+        "url": "https://www.raspberrypi.com/quickstart/raspberry-pi-camera-module-3/"
+      },
+      {
+        "name": "Raspberry Pi｜Camera Module 3 製品情報（Cable compatibility）",
+        "url": "https://www.raspberrypi.com/products/camera-module-3/"
+      },
+      {
+        "name": "GitHub Docs｜Getting permanent links to files",
+        "url": "https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files"
+      }
+    ],
+    "fact": "Prusaの組立説明では、新旧ともナットは9個ですが、種類と取り付け方が異なります。Raspberry Piのカメラでは接続先によってケーブルが変わります。",
+    "proposal": "円板の中心と軸穴を実物で照合し、対応する図と動きの予想を一緒に選びます。",
+    "limit": "紙での照合は未実施です。実物で穴位置の違いを読めるか、旧型を再使用するかは未確認です。",
+    "next": "円板・袋・説明図の新旧8組を順不同で示し、最初の判断、見た印、図の選び直し、判断までの秒数を記録します。",
+    "report": "reports/R022.md",
+    "topic": "技術継承",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      1
+    ],
+    "why": "再現試験の前に、図を取り直せば進める場合と、部品と袋が食い違って作業を止める場合を紙で区別できます。",
+    "links": {
+      "R012": "組立後の復帰を調べる前に、渡した図と部品の対応を確かめます。",
+      "R004": "円板の穴位置で変わる上下差を、仕様ごとの予想に使います。",
+      "R019": "袋詰めの照合を、開封後に説明図を選ぶ段階まで広げます。"
+    }
   }
 ]

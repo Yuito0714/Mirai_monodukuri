@@ -29,6 +29,7 @@
 - [R019　脚を選べる二足歩行キットの袋詰めと組立前の左右確認](reports/R019.md) · T-04 · 参考資料
 - [R020　球の道の展示で最初に何を実演するか｜試した回数と工夫の種類の記録](reports/R020.md) · T-04 · 参考資料
 - [R021　二足歩行ロボットの直進試験で進行方向を反転すると、横ずれの何が分かるか](reports/R021.md) · T-02 · 参考資料
+- [R022　紙カムの型紙を改訂したときに、手元の部品に合う組立説明を選ぶ方法](reports/R022.md) · T-05 · 参考資料
 
 ## R001
 
@@ -491,3 +492,25 @@ T-02 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
 出典　[Hyodoほか｜Outdoor Environments Walking by Biped Passive Dynamic Walker with Constraint Mechanism（2010年、6.3節）](https://www.fujipress.jp/main/wp-content/themes/Fujipress/phyosetsu.php?ppno=ROBOT002200030015#page=1) / [Borenstein・Feng｜UMBmark（1994年12月、3.2〜3.4節）](https://websites.umich.edu/~ykoren/uploads/Umbmark.pdf#page=13) / [米国国立標準技術研究所｜Bias caused by instrument drift](https://www.itl.nist.gov/div898/handbook/mpc/section3/mpc3312.htm) / [米国国立標準技術研究所｜Drift](https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc453.htm)
 
 検索語　二足歩行 / 直進 / 横ずれ / 床勾配 / 往復 / 旋回 / 受動歩行 / UMBmark / ABBA / linear / drift
+
+## R022
+
+### [紙カムの型紙を改訂したときに、手元の部品に合う組立説明を選ぶ方法](./reports/R022.md)
+
+[関連をたどる](topics/技術継承.md#r022)
+
+**[詳細レポートを読む](reports/R022.md)**
+
+T-05 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
+
+**資料の内容**　Prusaの組立説明では、新旧ともナットは9個ですが、種類と取り付け方が異なります。Raspberry Piのカメラでは接続先によってケーブルが変わります。
+
+**工房での応用案**　円板の中心と軸穴を実物で照合し、対応する図と動きの予想を一緒に選びます。
+
+**注意点**　紙での照合は未実施です。実物で穴位置の違いを読めるか、旧型を再使用するかは未確認です。
+
+**次の検証**　円板・袋・説明図の新旧8組を順不同で示し、最初の判断、見た印、図の選び直し、判断までの秒数を記録します。
+
+出典　[Prusa｜Original Prusa MINI+ kit assembly（2025年3月25日版、51〜54ページ）](https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf#page=51) / [Raspberry Pi｜Camera Module 3 quick start guide](https://www.raspberrypi.com/quickstart/raspberry-pi-camera-module-3/) / [Raspberry Pi｜Camera Module 3 製品情報（Cable compatibility）](https://www.raspberrypi.com/products/camera-module-3/) / [GitHub Docs｜Getting permanent links to files](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
+
+検索語　紙カム / 改訂 / 旧版 / 型紙 / 組立説明 / 互換性 / Prusa MINI+ / Z-carriage versions / Camera Module 3 / 固定リンク
