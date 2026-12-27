@@ -26,6 +26,7 @@
 - [R016　二足歩行ロボットの旋回を動画で測るときの胴体方位と進路の読み分け](reports/R016.md) · T-02 · 参考資料
 - [R017　定規の音を変える工作で、固定位置を自分で決めて試せるか](reports/R017.md) · T-03 · 参考資料
 - [R018　学祭の機材を借りる場合と部品を割引購入する場合の用途と返却条件](reports/R018.md) · T-06 · 参考資料
+- [R019　脚を選べる二足歩行キットの袋詰めと組立前の左右確認](reports/R019.md) · T-04 · 参考資料
 
 ## R001
 
@@ -422,3 +423,25 @@ T-06 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
 出典　[北陽電機｜NHK学生ロボコン応援プログラム（2021年6月4日）](https://www.hokuyo-aut.co.jp/topics/detail.php?id=123) / [Maquinista｜NHK学生ロボコン2026 結果報告＆総括（2026年7月16日）](https://maquinista.rogiken.org/2026/07/16/nhk%E5%AD%A6%E7%94%9F%E3%83%AD%E3%83%9C%E3%82%B3%E3%83%B32026-%E7%B5%90%E6%9E%9C%E5%A0%B1%E5%91%8A%EF%BC%86%E7%B7%8F%E6%8B%AC/) / [CoderDojo Japan｜Kata 道場向け支援の一覧](https://coderdojo.jp/kata) / [TFabWorks｜CoderDojo向け製品無償レンタルプログラム](https://tfabworks.com/coderdojo-rental/) / [TFabWorks｜学校関係者・ICT支援員向け評価機無料レンタルサービス](https://tfabworks.com/rental/) / [ダイセン電子工業｜ロボット無料貸出サービス](https://www.daisendenshi.com/robot/lending/) / [ミスミグループ本社｜2026年度公募開始](https://www.misumi.co.jp/news/news_261007) / [ミスミグループ本社｜応募要項・注意事項](https://www.misumi.co.jp/csr/st-project/entry/)
 
 検索語　貸与 / 返却 / 譲渡 / 目的外利用 / 部品支援 / 北陽電機 / Maquinista / CoderDojo / TFabWorks / ダイセン電子工業 / ミスミ
+
+## R019
+
+### [脚を選べる二足歩行キットの袋詰めと組立前の左右確認](./reports/R019.md)
+
+[関連をたどる](topics/生産.md#r019)
+
+**[詳細レポートを読む](reports/R019.md)**
+
+T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
+
+**資料の内容**　自動車工場の事例では専用の枠に同じ種類の別仕様が入り、取り違えが残りました。Prusaの組立説明書では本体の向きと左右の刻印を併せて確認します。
+
+**工房での応用案**　選んだ仕様と機体の前方を台紙に示し、脚の記号を袋詰め時と開封後に照合します。余った脚の戻し先も分けます。
+
+**注意点**　左右各1本で2仕様を仮定した紙の試験です。実物の互換性、表示の読みやすさ、誤りの発生率は未確認です。
+
+**次の検証**　紙の脚で正しい4袋と誤りを入れた8袋を用意し、一覧表と照合台紙の各12袋で見逃し、誤停止、開封後の配置、延べ時間を比べます。
+
+出典　[Fagerほか｜Links between kit quality and kit preparation design（2021年、事例C）](https://research.chalmers.se/publication/521355/file/521355_Fulltext.pdf) / [Brolin｜An investigation of cognitive aspects affecting human performance in manual assembly（2016年、本文49頁付近）](https://www.diva-portal.org/smash/get/diva2%3A1044531/FULLTEXT01.pdf) / [Prusa Research｜Original Prusa i3 MK3S+ kit assembly（第4章、70頁）](https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-i3-mk3s-kit-assembly_1128_en_2025-04-18.pdf)
+
+検索語　左右 / 取り違え / 仕分け / 袋詰め / 脚 / 仕様違い / 組立手順 / kitting / fitted / slots / kit / preparation / errors / motor / holders

@@ -954,5 +954,63 @@
       "R008": "持ち帰り用の購入部品と、共用機材の返却に必要な手作業を別の単位で見積もります。",
       "R002": "大会チームが借りた機材を、同じ団体の自由製作でも使えるか検討する際の確認項目です。"
     }
+  },
+  {
+    "id": "R019",
+    "title": "脚を選べる二足歩行キットの袋詰めと組立前の左右確認",
+    "task": "T-04",
+    "tags": [
+      "左右",
+      "取り違え",
+      "仕分け",
+      "袋詰め",
+      "脚",
+      "仕様違い",
+      "組立手順",
+      "kitting",
+      "fitted",
+      "slots",
+      "kit",
+      "preparation",
+      "errors",
+      "motor",
+      "holders"
+    ],
+    "checked": "2026-12-27",
+    "review": "2027-04-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Fagerほか｜Links between kit quality and kit preparation design（2021年、事例C）",
+        "url": "https://research.chalmers.se/publication/521355/file/521355_Fulltext.pdf"
+      },
+      {
+        "name": "Brolin｜An investigation of cognitive aspects affecting human performance in manual assembly（2016年、本文49頁付近）",
+        "url": "https://www.diva-portal.org/smash/get/diva2%3A1044531/FULLTEXT01.pdf"
+      },
+      {
+        "name": "Prusa Research｜Original Prusa i3 MK3S+ kit assembly（第4章、70頁）",
+        "url": "https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-i3-mk3s-kit-assembly_1128_en_2025-04-18.pdf"
+      }
+    ],
+    "fact": "自動車工場の事例では専用の枠に同じ種類の別仕様が入り、取り違えが残りました。Prusaの組立説明書では本体の向きと左右の刻印を併せて確認します。",
+    "proposal": "選んだ仕様と機体の前方を台紙に示し、脚の記号を袋詰め時と開封後に照合します。余った脚の戻し先も分けます。",
+    "limit": "左右各1本で2仕様を仮定した紙の試験です。実物の互換性、表示の読みやすさ、誤りの発生率は未確認です。",
+    "next": "紙の脚で正しい4袋と誤りを入れた8袋を用意し、一覧表と照合台紙の各12袋で見逃し、誤停止、開封後の配置、延べ時間を比べます。",
+    "report": "reports/R019.md",
+    "topic": "生産",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      1
+    ],
+    "why": "脚の種類を増やす前に、数が合っていても組めない袋を発見できるか、紙で試せます。",
+    "links": {
+      "R008": "左右別の良品在庫から求めた台数と、正しい組合せで袋詰めできた台数を照らし合わせます。",
+      "R013": "軸穴の動作確認を終えた単品が正しい組で届くまでの検査を補います。",
+      "R012": "別の作り手が説明書から機体の前方と左右を復元できるか確かめます。"
+    }
   }
 ]
