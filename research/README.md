@@ -30,6 +30,7 @@
 - [R020　球の道の展示で最初に何を実演するか｜試した回数と工夫の種類の記録](reports/R020.md) · T-04 · 参考資料
 - [R021　二足歩行ロボットの直進試験で進行方向を反転すると、横ずれの何が分かるか](reports/R021.md) · T-02 · 参考資料
 - [R022　紙カムの型紙を改訂したときに、手元の部品に合う組立説明を選ぶ方法](reports/R022.md) · T-05 · 参考資料
+- [R023　自由製作の展示で作者が席を外すとき、交代した人に何を任せるか](reports/R023.md) · T-01 · 参考資料
 
 ## R001
 
@@ -514,3 +515,25 @@ T-05 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
 出典　[Prusa｜Original Prusa MINI+ kit assembly（2025年3月25日版、51〜54ページ）](https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-mini-kit-assembly_1215_en_2025-03-25.pdf#page=51) / [Raspberry Pi｜Camera Module 3 quick start guide](https://www.raspberrypi.com/quickstart/raspberry-pi-camera-module-3/) / [Raspberry Pi｜Camera Module 3 製品情報（Cable compatibility）](https://www.raspberrypi.com/products/camera-module-3/) / [GitHub Docs｜Getting permanent links to files](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)
 
 検索語　紙カム / 改訂 / 旧版 / 型紙 / 組立説明 / 互換性 / Prusa MINI+ / Z-carriage versions / Camera Module 3 / 固定リンク
+
+## R023
+
+### [自由製作の展示で作者が席を外すとき、交代した人に何を任せるか](./reports/R023.md)
+
+[関連をたどる](topics/運営.md#r023)
+
+**[詳細レポートを読む](reports/R023.md)**
+
+T-01 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
+
+**資料の内容**　大阪のゲーム展示会では開発者が来られない作品を学生が担当しました。タルサのものづくりイベントでは短い休憩時に見守り役を探す支援を案内しています。
+
+**工房での応用案**　紙カムの展示で、見守り、実演、次の人への引き渡しのうち、交代者がどこまで担えるかを試します。
+
+**注意点**　他会場での試遊実績から工房の機構を復帰できるかは分かりません。学祭の条件と実機での交代は未確認です。
+
+**次の検証**　紙カムの正常終了、途中離脱、引っ掛かりを図で示し、交代者がどの場面で実演を止めるかと判断の理由を記録します。
+
+出典　[ゲームメーカーズ｜OSAKA INDIE GAMES SUMMIT 2025 現地取材](https://gamemakers.jp/article/2025_10_08_119705/) / [テバサキゲームズ｜制作日記 OIGS2025 出展レポ](https://note.com/tebasakigames/n/ndd82f8d2b9e5) / [Maker Faire Tulsa｜Maker Manual 2024（Breaks）](https://tulsa.makerfaire.com/wp-content/uploads/sites/99/2024/07/Maker_Manual_2024_07312024.pdf#page=6) / [UNICO｜東京ゲームショウ2025に出展しました！](https://unico-inc.jp/game/to-return/blog/?p=29)
+
+検索語　自由製作 / 作者不在 / 離席 / 展示交代 / 試遊 / 出展サポート / OIGS / Maker Faire Tulsa / 見守り / 復帰
