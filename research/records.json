@@ -1012,5 +1012,59 @@
       "R013": "軸穴の動作確認を終えた単品が正しい組で届くまでの検査を補います。",
       "R012": "別の作り手が説明書から機体の前方と左右を復元できるか確かめます。"
     }
+  },
+  {
+    "id": "R020",
+    "title": "球の道の展示で最初に何を実演するか｜試した回数と工夫の種類の記録",
+    "task": "T-04",
+    "tags": [
+      "実演",
+      "声かけ",
+      "問いかけ",
+      "自発的探索",
+      "球の道",
+      "試行回数",
+      "操作の種類",
+      "pedagogical",
+      "questions",
+      "spontaneous",
+      "exploration"
+    ],
+    "checked": "2026-12-27",
+    "review": "2027-06-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Bonawitzほか｜The double-edged sword of pedagogy（2011年、実験1）",
+        "url": "https://cocolab.stanford.edu/papers/BonawitzEtAl2011-Cognition.pdf"
+      },
+      {
+        "name": "Jeanほか｜Pedagogical Questions Empower Exploration（2019年）",
+        "url": "https://escholarship.org/content/qt9pz1p2wh/qt9pz1p2wh_noSplash_7859934f1ce9fba4479bae405e235e1b.pdf"
+      },
+      {
+        "name": "Daubertほか｜Pedagogical questions promote causal learning in preschoolers（2020年）",
+        "url": "https://www.nature.com/articles/s41598-020-77883-5.pdf"
+      }
+    ],
+    "fact": "玩具の一機能を教えた実験では他の機能の発見が少なくなりました。別の装置では直接の問いかけで試行回数が増えても、操作の種類には直接説明との差が確認されませんでした。",
+    "proposal": "操作方法を共通に実演した後、傾きを変える例を示す案と、変える場所を尋ねる案を比べます。反復と新しい種類の変更を分けます。",
+    "limit": "幼児の個別実験と学祭の共同展示では、目標、同伴者、装置の応答が異なります。部員の模擬試行では子どもの学習効果は判定できません。",
+    "next": "部員で同じ4場面を二つの案内で再現し、2人が独立に初回通過、再試行の機会、変更の種類、介入を記録して判定のずれを直します。",
+    "report": "reports/R020.md",
+    "topic": "教育",
+    "scores": [
+      3,
+      2,
+      3,
+      3,
+      1
+    ],
+    "why": "共同展示の案内を作る段階で、同じ工夫を繰り返した場合と別の条件を試した場合を区別できるか確認できます。",
+    "links": {
+      "R007": "再試行の機会があった組を分母にし、何を変えたかと直前の声かけを対応させます。",
+      "R010": "中央の区間だけを交換できる展示を使い、案内の仕方を比較します。",
+      "R014": "別の参加者が変えた区間の影響を、本人が試した工夫と分けます。"
+    }
   }
 ]

@@ -27,6 +27,7 @@
 - [R017　定規の音を変える工作で、固定位置を自分で決めて試せるか](reports/R017.md) · T-03 · 参考資料
 - [R018　学祭の機材を借りる場合と部品を割引購入する場合の用途と返却条件](reports/R018.md) · T-06 · 参考資料
 - [R019　脚を選べる二足歩行キットの袋詰めと組立前の左右確認](reports/R019.md) · T-04 · 参考資料
+- [R020　球の道の展示で最初に何を実演するか｜試した回数と工夫の種類の記録](reports/R020.md) · T-04 · 参考資料
 
 ## R001
 
@@ -445,3 +446,25 @@ T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-04-01
 出典　[Fagerほか｜Links between kit quality and kit preparation design（2021年、事例C）](https://research.chalmers.se/publication/521355/file/521355_Fulltext.pdf) / [Brolin｜An investigation of cognitive aspects affecting human performance in manual assembly（2016年、本文49頁付近）](https://www.diva-portal.org/smash/get/diva2%3A1044531/FULLTEXT01.pdf) / [Prusa Research｜Original Prusa i3 MK3S+ kit assembly（第4章、70頁）](https://help.prusa3d.com/wp-content/uploads/generated/original-prusa-i3-mk3s-kit-assembly_1128_en_2025-04-18.pdf)
 
 検索語　左右 / 取り違え / 仕分け / 袋詰め / 脚 / 仕様違い / 組立手順 / kitting / fitted / slots / kit / preparation / errors / motor / holders
+
+## R020
+
+### [球の道の展示で最初に何を実演するか｜試した回数と工夫の種類の記録](./reports/R020.md)
+
+[関連をたどる](topics/教育.md#r020)
+
+**[詳細レポートを読む](reports/R020.md)**
+
+T-04 · 参考資料 · 確認 2026-12-27 · 再確認目安 2027-06-01
+
+**資料の内容**　玩具の一機能を教えた実験では他の機能の発見が少なくなりました。別の装置では直接の問いかけで試行回数が増えても、操作の種類には直接説明との差が確認されませんでした。
+
+**工房での応用案**　操作方法を共通に実演した後、傾きを変える例を示す案と、変える場所を尋ねる案を比べます。反復と新しい種類の変更を分けます。
+
+**注意点**　幼児の個別実験と学祭の共同展示では、目標、同伴者、装置の応答が異なります。部員の模擬試行では子どもの学習効果は判定できません。
+
+**次の検証**　部員で同じ4場面を二つの案内で再現し、2人が独立に初回通過、再試行の機会、変更の種類、介入を記録して判定のずれを直します。
+
+出典　[Bonawitzほか｜The double-edged sword of pedagogy（2011年、実験1）](https://cocolab.stanford.edu/papers/BonawitzEtAl2011-Cognition.pdf) / [Jeanほか｜Pedagogical Questions Empower Exploration（2019年）](https://escholarship.org/content/qt9pz1p2wh/qt9pz1p2wh_noSplash_7859934f1ce9fba4479bae405e235e1b.pdf) / [Daubertほか｜Pedagogical questions promote causal learning in preschoolers（2020年）](https://www.nature.com/articles/s41598-020-77883-5.pdf)
+
+検索語　実演 / 声かけ / 問いかけ / 自発的探索 / 球の道 / 試行回数 / 操作の種類 / pedagogical / questions / spontaneous / exploration
