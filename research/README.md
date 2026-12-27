@@ -38,6 +38,7 @@
 - [R028　二足歩行ロボットの側面動画で、片足と床の隙間が続く時間をどう読むか](reports/R028.md) · T-02 · 参考資料
 - [R029　球の道を次の組に渡すとき、実物に直前2回の記録を添えるか](reports/R029.md) · T-04 · 参考資料
 - [R030　紙カムの型紙を別の環境で印刷するとき、縦横の倍率と端の欠けをどう確かめるか](reports/R030.md) · T-05 · 参考資料
+- [R031　同じ部品を並べて印刷するとき、不良が出た位置とノズルが通る順番をどう記録するか](reports/R031.md) · T-04 · 参考資料
 
 ## R001
 
@@ -698,3 +699,25 @@ T-05 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
 出典　[Adobe Acrobat｜Adjust page size for printing](https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html) / [キヤノン｜印刷できる範囲（G7030、文書番号100974）](https://faq.canon.jp/app/answers/detail/a_id/100974/~/%E3%80%90%E3%82%A4%E3%83%B3%E3%82%AF%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC%E3%80%91%E5%8D%B0%E5%88%B7%E3%81%A7%E3%81%8D%E3%82%8B%E7%AF%84%E5%9B%B2-%28g7030%29) / [Sewlore｜How to Print & Assemble PDF Sewing Patterns](https://sewlore.com/pages/printing-assembly)
 
 検索語　紙カム / 型紙 / 印刷倍率 / 実際のサイズ / フチなし / 確認線 / test square / 偏心量
+
+## R031
+
+### [同じ部品を並べて印刷するとき、不良が出た位置とノズルが通る順番をどう記録するか](./reports/R031.md)
+
+[関連をたどる](topics/生産.md#r031)
+
+**[詳細レポートを読む](reports/R031.md)**
+
+T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
+
+**資料の内容**　PLA試験片の研究では同じ色でも配置によって断面積に差がありました。5個同時に印刷した場合、右側でずれが大きくなる傾向には例外がありました。
+
+**工房での応用案**　同じ部品を並べる3回の印刷で、取り外す前の位置、穴の輪郭を印刷する順番、初回の検品結果を対応させます。
+
+**注意点**　試験片の断面積から軸穴の不良率は分かりません。位置と順番が毎回同じなら両者を切り分けられません。
+
+**次の検証**　既存の印刷プレビューで穴の輪郭をたどり、順番を読める層を決めます。3回分の配置図に位置別の検品数と不合格数を残します。
+
+出典　[Applied Sciences（2024）｜Effect of the Printing Scenario on the Dimensional Accuracy and the Tensile Strength of Different Colored PLA Specimens Produced by Fused Deposition Modeling](https://www.mdpi.com/2076-3417/14/17/7642) / [NIST/SEMATECH｜5.3.3.2. Randomized block designs](https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm)
+
+検索語　造形位置 / 配置図 / 印刷順 / ノズル / 軸穴 / プレート / ブロック化 / PLA / specimen position
