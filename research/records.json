@@ -1347,5 +1347,61 @@
       "R013": "手直し後に再検査を通った部品だけを初回合格に加えます。",
       "R015": "最終回の空き枠をいつ個人製作に開放できるかを比較します。"
     }
+  },
+  {
+    "id": "R026",
+    "title": "二足歩行キットの脚を固定する前に、図を見て左右と向きを確かめる方法",
+    "task": "T-04",
+    "tags": [
+      "説明図",
+      "矢印",
+      "左右",
+      "前後",
+      "自己修正",
+      "組立手順",
+      "pictorial",
+      "assembly",
+      "instructions",
+      "action",
+      "diagrams",
+      "Martin",
+      "Agrawala"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-04-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Agrawalaほか｜Designing Effective Step-By-Step Assembly Instructions（2003年、図2）",
+        "url": "https://graphics.stanford.edu/papers/assembly_instructions/assembly.pdf"
+      },
+      {
+        "name": "Heiser・Tversky｜Arrows in Comprehending and Producing Mechanical Diagrams（2006年）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21702825/"
+      },
+      {
+        "name": "Martin｜Usability of Pictorial Toy Assembly Instructions for Young Children（2007年、本文177–178頁付近）",
+        "url": "https://vtechworks.lib.vt.edu/bitstream/handle/10919/26237/Martin_Usability_of_Toy_Assembly_Instructions.pdf?isAllowed=y&sequence=1#page=190"
+      }
+    ],
+    "fact": "テレビ台の組立では操作を描く図が有効でした。玩具の組立では、矢印を丸太と読んだ子どもが2人、小さな補足図を別工程と読んだ子どもが6人いました。",
+    "proposal": "脚を置く操作図の後に、左右の文字と前端の切り欠きが見える確認図を加え、自分で直せるかを調べます。",
+    "limit": "紙模型をメンバーが試す計画です。実機で印が見えるか、子どもが図だけで進められるかは未確認です。",
+    "next": "操作図だけの案と確認図を加えた案を胴体の向き2条件で各案4回ずつ試し、初回配置、合図前の修正、支援、余分な操作を記録します。",
+    "report": "reports/R026.md",
+    "topic": "教育",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      1
+    ],
+    "why": "脚を選べる体験を試す前に、組立中に自分で気づける誤りと、スタッフの支援が必要な箇所を分けられます。",
+    "links": {
+      "R019": "正しい脚を受け取った後、胴体の向きによって左右を取り違える場面を調べます。",
+      "R008": "確認図を増やしたときの参加者の経過時間とスタッフの延べ対応時間を分けます。",
+      "R007": "組立の修正と、歩き方を比べるために自分で選んだ再試行を区別します。"
+    }
   }
 ]

@@ -33,6 +33,7 @@
 - [R023　自由製作の展示で作者が席を外すとき、交代した人に何を任せるか](reports/R023.md) · T-01 · 参考資料
 - [R024　影絵の家を大きく映すとき、窓の明かりが残る位置を探す工作](reports/R024.md) · T-03 · 参考資料
 - [R025　3Dプリント部品の不良が同じプレートに集中するとき、200個分の印刷枠をどう見積もるか](reports/R025.md) · T-04 · 参考資料
+- [R026　二足歩行キットの脚を固定する前に、図を見て左右と向きを確かめる方法](reports/R026.md) · T-04 · 参考資料
 
 ## R001
 
@@ -583,3 +584,25 @@ T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
 出典　[Prusa｜Sequential printing](https://help.prusa3d.com/article/sequential-printing_124589?product=mk3) / [Prusa｜Cancel Object](https://help.prusa3d.com/article/cancel-object-mk4-s-mk3-9-s-xl-core-one-gen-2-mini_648856?product=mk4) / [NIST｜Binomial Distribution](https://www.itl.nist.gov/div898/handbook/eda/section3/eda366i.htm) / [NIST Dataplot｜Exact Binomial](https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbino.htm)
 
 検索語　量産 / 同時不良 / 全損 / 良品率 / 納期 / 二項分布 / 片側信頼上限 / 逐次印刷 / 予備枠
+
+## R026
+
+### [二足歩行キットの脚を固定する前に、図を見て左右と向きを確かめる方法](./reports/R026.md)
+
+[関連をたどる](topics/教育.md#r026)
+
+**[詳細レポートを読む](reports/R026.md)**
+
+T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
+
+**資料の内容**　テレビ台の組立では操作を描く図が有効でした。玩具の組立では、矢印を丸太と読んだ子どもが2人、小さな補足図を別工程と読んだ子どもが6人いました。
+
+**工房での応用案**　脚を置く操作図の後に、左右の文字と前端の切り欠きが見える確認図を加え、自分で直せるかを調べます。
+
+**注意点**　紙模型をメンバーが試す計画です。実機で印が見えるか、子どもが図だけで進められるかは未確認です。
+
+**次の検証**　操作図だけの案と確認図を加えた案を胴体の向き2条件で各案4回ずつ試し、初回配置、合図前の修正、支援、余分な操作を記録します。
+
+出典　[Agrawalaほか｜Designing Effective Step-By-Step Assembly Instructions（2003年、図2）](https://graphics.stanford.edu/papers/assembly_instructions/assembly.pdf) / [Heiser・Tversky｜Arrows in Comprehending and Producing Mechanical Diagrams（2006年）](https://pubmed.ncbi.nlm.nih.gov/21702825/) / [Martin｜Usability of Pictorial Toy Assembly Instructions for Young Children（2007年、本文177–178頁付近）](https://vtechworks.lib.vt.edu/bitstream/handle/10919/26237/Martin_Usability_of_Toy_Assembly_Instructions.pdf?isAllowed=y&sequence=1#page=190)
+
+検索語　説明図 / 矢印 / 左右 / 前後 / 自己修正 / 組立手順 / pictorial / assembly / instructions / action / diagrams / Martin / Agrawala
