@@ -43,6 +43,7 @@
 - [R033　共同製作を途中で離れるとき、作りかけの作品と保管箱をどう引き継ぐか](reports/R033.md) · T-01 · 参考資料
 - [R034　二足歩行の旋回試験で歩く速さが変わったとき、電池と脚の影響をどう調べるか](reports/R034.md) · T-02 · 参考資料
 - [R035　球の道で見本を片付けた後、影絵でも調べたい条件だけを変えられるか](reports/R035.md) · T-04 · 参考資料
+- [R036　子どもゆめ基金の教材開発で必要な無償提供と利用許諾の範囲（2027年度）](reports/R036.md) · T-06 · 募集終了
 
 ## R001
 
@@ -813,3 +814,25 @@ T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
 出典　[Klahr・Nigam｜The Equivalence of Learning Paths in Early Science Instruction（2004年、図4・表2）](https://lexiconic.net/pedagogy/KlahrNigam.PsychSci.pdf) / [Lorchほか｜Oversimplifying Teaching of the Control of Variables Strategy（2020年、実験1）](https://journals.copmadrid.org/psed/art/psed2019a13) / [Strand-Cary・Klahr｜Developing elementary science skills（2008年、3年後の追跡を含む研究）](https://www.cmu.edu/dietrich/psychology/pdf/klahr/PDFs/Strand-Cary%20and%20Klahr%202008.pdf)
 
 検索語　球の道 / 影絵 / 転移 / 条件制御 / 変数統制 / 見本 / 実験計画 / control of variables / transfer / ramps / Klahr / Lorch
+
+## R036
+
+### [子どもゆめ基金の教材開発で必要な無償提供と利用許諾の範囲（2027年度）](./reports/R036.md)
+
+[関連をたどる](topics/支援.md#r036)
+
+**[詳細レポートを読む](reports/R036.md)**
+
+T-06 · 募集終了 · 確認 2026-12-28 · 再確認目安 2027-09-01
+
+**資料の内容**　2027年度分は2026年12月2日に締め切られました。開発と普及の助成が終わった後も最低2年間、インターネットでの無償提供と普及活動が必要です。
+
+**工房での応用案**　球の道の教材を例に、無料で閲覧できる範囲と、第三者が改変・配布できる範囲を分けて記録します。
+
+**注意点**　詳細な利用条件と報告日は地域の募集情報によります。工房の応募資格や次年度の条件は未確認です。
+
+**次の検証**　紙の画面案を別の読み手に渡し、教材の復元、転載の判断、助成終了後の報告準備を試します。
+
+出典　[国立青少年教育振興機構｜令和9年度募集案内 第4章 教材開発・普及活動コース（EPOちゅうごく掲載版）](https://epo-cg.jp/epo/wp-content/uploads/2026/10/R9Guidance_REALL-1.pdf#page=86) / [中国環境パートナーシップオフィス｜令和9年度 子ども向け教材開発・普及活動](https://epo-cg.jp/blog/261202kodomoyume/) / [やまぐち県民活動支援センター｜令和9年度 教材開発・普及活動](https://kenmin.pref.yamaguchi.lg.jp/jyosei/jyosei64468-3/) / [国立青少年教育振興機構｜令和7年度 交付の手引き 教材の普及・利用状況の報告](https://yumekikin.niye.go.jp/wp-content/uploads/2025/04/R7_guidance_teaching.pdf#page=46) / [Creative Commons｜表示 4.0 国際の概要](https://creativecommons.org/licenses/by/4.0/deed.ja) / [Creative Commons｜表示・非営利 4.0 国際の概要](https://creativecommons.org/licenses/by-nc/4.0/deed.ja)
+
+検索語　子どもゆめ基金 / 令和9年度 / 社会教育 / デジタル教材 / 普及活動 / 無償提供 / 利用許諾 / CC BY / 引き継ぎ
