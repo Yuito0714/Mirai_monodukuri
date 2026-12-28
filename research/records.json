@@ -2150,5 +2150,58 @@
       "R004": "円板を交換した際に、回数を比べる前に受け板との接触を調べます。",
       "R023": "展示交代時に観察だけで止める範囲と、作り手が調整する範囲を分けます。"
     }
+  },
+  {
+    "id": "R040",
+    "title": "紙ヘリコプターを落とす高さで、最初の一回転と着地までの時間はどう変わるか",
+    "task": "T-03",
+    "tags": [
+      "紙ヘリコプター",
+      "自動回転",
+      "落下時間",
+      "回転数",
+      "終端速度",
+      "paper helicopter",
+      "高さ"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-06-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "url": "https://www.jpl.nasa.gov/edu/resources/project/make-a-paper-mars-helicopter-2/",
+        "name": "NASA JPL｜Make a Paper Mars Helicopter（2024年10月15日更新）"
+      },
+      {
+        "url": "https://web.mit.edu/10.10/www/fa02/Problems/homework13_14.pdf",
+        "name": "MIT｜10.10 Homework 13 and 14（1ページ）"
+      },
+      {
+        "url": "https://www.stat.purdue.edu/~dkjlin/documents/publications/2014/2014_JQT_1.pdf",
+        "name": "Journal of Quality Technology｜Dimensional Analysis and Its Applications in Statistics（2014年、PDF 8～11ページ）"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2214785322063714",
+        "name": "Materials Today: Proceedings｜Experimental investigation to understand robust design with paper helicopter（公開抜粋）"
+      }
+    ],
+    "fact": "NASAの教材では高さを変えて回転数を予測します。MITの演習では高さを固定し、同じ機体を繰り返し落とす試験と、同じ形を作り直す試験を組み合わせています。",
+    "proposal": "同じ機体を二つの高さから落とし、一回転を終える前に着いた回も残します。その後、翼端を折った別の機体と比べます。",
+    "limit": "一回転を終えても落下速度が一定とは限りません。機体ごとの折り方の差もあるため、各形1機では翼の効果を確定できません。",
+    "next": "紙2機を0.60 mと1.20 mから各3回、計12回落とし、最初の一回転と初めて床に触れる瞬間を読み取れるか試します。",
+    "report": "reports/R040.md",
+    "topic": "教材",
+    "scores": [
+      2,
+      2,
+      3,
+      3,
+      0
+    ],
+    "why": "高さを変えるだけで予想を試せる工作です。短い落下で回転を見分けられるかを、展示方法を決める前に確認できます。",
+    "links": {
+      "R032": "紙の折り方を変えると同時に変わる寸法を、橋の道幅と翼の長さで比較します。",
+      "R035": "高さと翼の形を同時に変えずに比べる課題として、別の工作で学んだ方法を試せます。"
+    }
   }
 ]

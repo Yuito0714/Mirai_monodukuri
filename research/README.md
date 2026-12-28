@@ -47,6 +47,7 @@
 - [R037　別のプリンタで作った軸と穴を混ぜて使えるか、袋詰めできる組数をどう数えるか](reports/R037.md) · T-04 · 参考資料
 - [R038　球の道の体験で呼び出しを見逃した組が戻ったとき、どこで順番を確認できるか](reports/R038.md) · T-04 · 参考資料
 - [R039　紙カムの人形が途中で止まったときに、受け板の端と縦棒の戻りをどう調べるか](reports/R039.md) · T-05 · 参考資料
+- [R040　紙ヘリコプターを落とす高さで、最初の一回転と着地までの時間はどう変わるか](reports/R040.md) · T-03 · 参考資料
 
 ## R001
 
@@ -905,3 +906,25 @@ T-05 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
 出典　[Exploratorium｜Cardboard Automata（4～6、9ページ）](https://www.exploratorium.edu/sites/default/files/tinkering/files/Instructions/cardboard_automata_guide_final_screen.pdf) / [Exploratorium｜Automata Examples（2014年8月19日）](https://www.exploratorium.edu/tinkering/blog/2014/08/19/automata-examples) / [IngridScience｜Automaton – cardboard and foam machine](https://www.ingridscience.ca/node/575) / [Union College｜MER312 Cam Followers, Determining Face Width（21ページ）](https://rbb.union.edu/courses/mer312/content/data/Lectures/MER312%20L25%20CAM%20Followers%20-%20update.pdf#page=21)
 
 検索語　紙カム / 復旧 / 故障例 / 平面従動節 / 受け板 / 接触点 / face width / troubleshooting
+
+## R040
+
+### [紙ヘリコプターを落とす高さで、最初の一回転と着地までの時間はどう変わるか](./reports/R040.md)
+
+[関連をたどる](topics/教材.md#r040)
+
+**[詳細レポートを読む](reports/R040.md)**
+
+T-03 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
+
+**資料の内容**　NASAの教材では高さを変えて回転数を予測します。MITの演習では高さを固定し、同じ機体を繰り返し落とす試験と、同じ形を作り直す試験を組み合わせています。
+
+**工房での応用案**　同じ機体を二つの高さから落とし、一回転を終える前に着いた回も残します。その後、翼端を折った別の機体と比べます。
+
+**注意点**　一回転を終えても落下速度が一定とは限りません。機体ごとの折り方の差もあるため、各形1機では翼の効果を確定できません。
+
+**次の検証**　紙2機を0.60 mと1.20 mから各3回、計12回落とし、最初の一回転と初めて床に触れる瞬間を読み取れるか試します。
+
+出典　[NASA JPL｜Make a Paper Mars Helicopter（2024年10月15日更新）](https://www.jpl.nasa.gov/edu/resources/project/make-a-paper-mars-helicopter-2/) / [MIT｜10.10 Homework 13 and 14（1ページ）](https://web.mit.edu/10.10/www/fa02/Problems/homework13_14.pdf) / [Journal of Quality Technology｜Dimensional Analysis and Its Applications in Statistics（2014年、PDF 8～11ページ）](https://www.stat.purdue.edu/~dkjlin/documents/publications/2014/2014_JQT_1.pdf) / [Materials Today: Proceedings｜Experimental investigation to understand robust design with paper helicopter（公開抜粋）](https://www.sciencedirect.com/science/article/abs/pii/S2214785322063714)
+
+検索語　紙ヘリコプター / 自動回転 / 落下時間 / 回転数 / 終端速度 / paper helicopter / 高さ
