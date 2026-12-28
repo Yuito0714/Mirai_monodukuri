@@ -49,6 +49,7 @@
 - [R039　紙カムの人形が途中で止まったときに、受け板の端と縦棒の戻りをどう調べるか](reports/R039.md) · T-05 · 参考資料
 - [R040　紙ヘリコプターを落とす高さで、最初の一回転と着地までの時間はどう変わるか](reports/R040.md) · T-03 · 参考資料
 - [R041　共用3Dプリンタの予約を延ばせるか、次の人に渡せる時刻をどう見積もるか](reports/R041.md) · T-01 · 参考資料
+- [R042　二足歩行の短い軌跡から曲がる向きと旋回半径をどこまで読めるか](reports/R042.md) · T-02 · 参考資料
 
 ## R001
 
@@ -951,3 +952,25 @@ T-01 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-03-01
 出典　[多摩美術大学 TAMALABO｜3.FFF方式・セルフ利用（第17節）](https://sites.google.com/tamabi.ac.jp/csc-tamalabo/what-you-can-do/machines/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC/%E6%A9%9F%E6%9D%90%E5%88%A9%E7%94%A8%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB/3-fff%E6%96%B9%E5%BC%8F%E3%82%BB%E3%83%AB%E3%83%95%E5%88%A9%E7%94%A8) / [旭川市｜テック・ラボ オープンラボ（機器利用）](https://www.city.asahikawa.hokkaido.jp/science/06/d073852.html) / [旭川市｜テック・ラボ利用規約（2021年10月1日、2ページ）](https://www.city.asahikawa.hokkaido.jp/science/06/d073852_d/fil/kiyaku.pdf) / [ヴァンター市｜Värkkäämö workshop（2024年5月30日）](https://www.vantaa.fi/en/topical/article/varkkaamo-workshop)
 
 検索語　運営 / 自由製作 / 共同開発 / 予約延長 / 共用3Dプリンタ / 引き渡し / 片付け / プレート / 回収 / TAMALABO / next reservation
+
+## R042
+
+### [二足歩行の短い軌跡から曲がる向きと旋回半径をどこまで読めるか](./reports/R042.md)
+
+[関連をたどる](topics/技術.md#r042)
+
+**[詳細レポートを読む](reports/R042.md)**
+
+T-02 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
+
+**資料の内容**　円を測る点の角度間隔で半径の感度が変わります。画素上の円弧では弦からの膨らみが小さいほど半径の相対誤差が大きくなり得ます。
+
+**工房での応用案**　右脚の着地ごとに胴体の中点を追い、3点の並びから曲がる向きが読み取り誤差で反転し得るかを調べます。半径は範囲も併記します。
+
+**注意点**　各点の誤差上限は未確認です。判定の保留は直進を意味せず、3点だけでは一定半径の旋回も確認できません。
+
+**次の検証**　既知の直線と左右の折れを撮影し、無改造の往復8走で短い区間と全区間の向き、保留数、半径の範囲を比べます。
+
+出典　[米国国立標準技術研究所｜The Sensitivity of Three-Point Circle Fitting（1994年、図5と結論）](https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir5501.pdf) / [Beraほか｜On Chord and Sagitta in ℤ²（2014年、図4・5）](https://arxiv.org/pdf/1411.1668) / [Chernov｜Fitting circles to scattered data: parameter estimates have no moments（2009年、定理1）](https://arxiv.org/pdf/0907.0429)
+
+検索語　二足歩行 / 旋回半径 / 弦高 / 矢高 / 短い円弧 / 三点円 / 直進 / 外積 / 誤差上限 / circle fitting / short arcs / sagitta / radius uncertainty
