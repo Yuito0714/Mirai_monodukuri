@@ -45,6 +45,7 @@
 - [R035　球の道で見本を片付けた後、影絵でも調べたい条件だけを変えられるか](reports/R035.md) · T-04 · 参考資料
 - [R036　子どもゆめ基金の教材開発で必要な無償提供と利用許諾の範囲（2027年度）](reports/R036.md) · T-06 · 募集終了
 - [R037　別のプリンタで作った軸と穴を混ぜて使えるか、袋詰めできる組数をどう数えるか](reports/R037.md) · T-04 · 参考資料
+- [R038　球の道の体験で呼び出しを見逃した組が戻ったとき、どこで順番を確認できるか](reports/R038.md) · T-04 · 参考資料
 
 ## R001
 
@@ -859,3 +860,25 @@ T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
 出典　[Journal of Manufacturing and Materials Processing（2024）｜A Study of Fit and Friction Force as a Function of the Printing Process for FFF 3D-Printed Piston–Cylinder Assembly](https://www.mdpi.com/2504-4494/8/6/249) / [Processes（2023）｜Accuracy of FDM PLA Polymer 3D Printing Technology Based on Tolerance Fields](https://www.mdpi.com/2227-9717/11/10/2810) / [SciPy｜maximum_bipartite_matching の定義と計算例](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.maximum_bipartite_matching.html)
 
 検索語　互換性 / 軸穴 / 選択組立 / プリンタ間差 / 直径すきま / 組み合わせ / 最大マッチング / 袋詰め
+
+## R038
+
+### [球の道の体験で呼び出しを見逃した組が戻ったとき、どこで順番を確認できるか](./reports/R038.md)
+
+[関連をたどる](topics/運営.md#r038)
+
+**[詳細レポートを読む](reports/R038.md)**
+
+T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-03-01
+
+**資料の内容**　愛知県の体験談では、手招きで順番が分かった例と、振動で係を見続ける負担が減った例があります。千葉県の旧資料では番号の再表示も扱っています。
+
+**工房での応用案**　球の道の机に進む番号と、受付で順番を確認する番号を別の欄に示し、音声と本人が選べる合図を併用します。
+
+**注意点**　窓口の事例から学祭で必要な掲示時間や再案内の順序は決まりません。紙の試験では実際の見やすさや参加しやすさを判定できません。
+
+**次の検証**　通常の交代、見逃し後の復帰、道の復旧中の3場面で、番号を一つだけ示す案と二欄に分ける案を計12回比べます。
+
+出典　[札幌市青少年科学館｜館内イベントおよび一部展示物の受付方法について](https://www.ssc.slp.or.jp/news/single/74) / [愛知県｜企業向け小冊子の紹介と金融機関での体験談](https://www.pref.aichi.jp/soshiki/shogai/2021disability-welfare-division-booklet.html) / [長浜市｜耳マークカード](https://www.city.nagahama.lg.jp/0000012785.html) / [千葉県｜別冊3 障害のある人に対する情報保障のためのガイドライン（旧資料）](https://www.pref.chiba.lg.jp/shoufuku/shingikai/suishin/giji/documents/07-a3.pdf#page=23) / [千葉県｜ガイドラインの策定・改定の経緯](https://www.pref.chiba.lg.jp/shoufuku/shougai-kurashi/jouhouhoshou/) / [千葉県｜障害のある人の情報保障のためのガイドライン（7ページ）](https://www.pref.chiba.lg.jp/shoufuku/shougai-kurashi/jouhouhoshou/documents/jyouhouhosyounogaidorain.pdf)
+
+検索語　整理券 / 呼び出し / 再表示 / 交代 / 番号札 / 情報保障 / 手招き / 再集合
