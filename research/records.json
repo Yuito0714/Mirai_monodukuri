@@ -1859,5 +1859,61 @@
       "R021": "往復8走の順番に休止時間の記録を加えます。",
       "R028": "右足の隙間が消えたコマから周期を読みます。"
     }
+  },
+  {
+    "id": "R035",
+    "title": "球の道で見本を片付けた後、影絵でも調べたい条件だけを変えられるか",
+    "task": "T-04",
+    "tags": [
+      "球の道",
+      "影絵",
+      "転移",
+      "条件制御",
+      "変数統制",
+      "見本",
+      "実験計画",
+      "control of variables",
+      "transfer",
+      "ramps",
+      "Klahr",
+      "Lorch"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-06-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Klahr・Nigam｜The Equivalence of Learning Paths in Early Science Instruction（2004年、図4・表2）",
+        "url": "https://lexiconic.net/pedagogy/KlahrNigam.PsychSci.pdf"
+      },
+      {
+        "name": "Lorchほか｜Oversimplifying Teaching of the Control of Variables Strategy（2020年、実験1）",
+        "url": "https://journals.copmadrid.org/psed/art/psed2019a13"
+      },
+      {
+        "name": "Strand-Cary・Klahr｜Developing elementary science skills（2008年、3年後の追跡を含む研究）",
+        "url": "https://www.cmu.edu/dietrich/psychology/pdf/klahr/PDFs/Strand-Cary%20and%20Klahr%202008.pdf"
+      }
+    ],
+    "fact": "斜面の比較方法を教えると、4問中3問以上で条件をそろえた児童が増えました。別の研究では、扱う条件を四つから二つに減らすと別課題での成績も下がりました。",
+    "proposal": "球の道で比べ方を示し、見本を片付けてから、影絵の家の位置だけが違う二つの設定を作れるか確かめます。",
+    "limit": "直後の一例では既に知っていた可能性や偶然を除けず、長期の定着も判断できません。",
+    "next": "部員が影絵の4場面を演じ、観察役2人が最初の設定、助言後の変更、理由を別々に記録します。",
+    "report": "reports/R035.md",
+    "topic": "教育",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      1
+    ],
+    "why": "共同展示に別の工作を加える前に、見本から何を学んでほしいかと、追加の説明にかかる時間を検討できます。",
+    "links": {
+      "R020": "最初の実演で見せる操作と、別の工作で使う比べ方を区別します。",
+      "R024": "影絵の家の位置と窓幅を別々に選べる課題にします。",
+      "R029": "交代時の記録を外し、前の設定を参照できない場面を作ります。",
+      "R010": "共同展示の自由な試行を残し、追加課題にかかる時間を別に測ります。"
+    }
   }
 ]

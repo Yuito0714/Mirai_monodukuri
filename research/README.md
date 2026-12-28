@@ -42,6 +42,7 @@
 - [R032　紙の橋の折り幅を変えて、荷物が通る道幅と中央のたわみを比べる工作](reports/R032.md) · T-03 · 参考資料
 - [R033　共同製作を途中で離れるとき、作りかけの作品と保管箱をどう引き継ぐか](reports/R033.md) · T-01 · 参考資料
 - [R034　二足歩行の旋回試験で歩く速さが変わったとき、電池と脚の影響をどう調べるか](reports/R034.md) · T-02 · 参考資料
+- [R035　球の道で見本を片付けた後、影絵でも調べたい条件だけを変えられるか](reports/R035.md) · T-04 · 参考資料
 
 ## R001
 
@@ -790,3 +791,25 @@ T-02 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
 出典　[Energizer｜Alkaline Manganese Dioxide Handbook and Application Manual（2018年、図9と断続使用の節）](https://energizer.com/wp-content/uploads/2023/12/alkaline_appman.pdf#page=8) / [Pololu｜Micro Metal Gearmotors（2026年2月、Rev 6.2、16ページ）](https://www.pololu.com/file/0J1487/pololu-micro-metal-gearmotors_rev-6-0.pdf#page=16) / [Bio-Inspired Design and Dynamic Maneuverability of a Minimally Actuated Six-Legged Robot（2010年、図7〜9）](https://faculty.washington.edu/sburden/_papers/HooverBurden2010biorob.pdf#page=6)
 
 検索語　二足歩行 / 旋回 / 歩行周期 / 電池 / 休止時間 / 実効抵抗 / トルク / 角速度 / stride / frequency / turning / rate / duty / cycle
+
+## R035
+
+### [球の道で見本を片付けた後、影絵でも調べたい条件だけを変えられるか](./reports/R035.md)
+
+[関連をたどる](topics/教育.md#r035)
+
+**[詳細レポートを読む](reports/R035.md)**
+
+T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
+
+**資料の内容**　斜面の比較方法を教えると、4問中3問以上で条件をそろえた児童が増えました。別の研究では、扱う条件を四つから二つに減らすと別課題での成績も下がりました。
+
+**工房での応用案**　球の道で比べ方を示し、見本を片付けてから、影絵の家の位置だけが違う二つの設定を作れるか確かめます。
+
+**注意点**　直後の一例では既に知っていた可能性や偶然を除けず、長期の定着も判断できません。
+
+**次の検証**　部員が影絵の4場面を演じ、観察役2人が最初の設定、助言後の変更、理由を別々に記録します。
+
+出典　[Klahr・Nigam｜The Equivalence of Learning Paths in Early Science Instruction（2004年、図4・表2）](https://lexiconic.net/pedagogy/KlahrNigam.PsychSci.pdf) / [Lorchほか｜Oversimplifying Teaching of the Control of Variables Strategy（2020年、実験1）](https://journals.copmadrid.org/psed/art/psed2019a13) / [Strand-Cary・Klahr｜Developing elementary science skills（2008年、3年後の追跡を含む研究）](https://www.cmu.edu/dietrich/psychology/pdf/klahr/PDFs/Strand-Cary%20and%20Klahr%202008.pdf)
+
+検索語　球の道 / 影絵 / 転移 / 条件制御 / 変数統制 / 見本 / 実験計画 / control of variables / transfer / ramps / Klahr / Lorch
