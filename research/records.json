@@ -1747,5 +1747,59 @@
       "R007": "通行幅と沈み込みのどちらを見て折り直したかを観察します。",
       "R010": "一組ずつ橋を作り替える場合と球の道の一区間を交換する場合で、次の組に渡すまでの時間を比べます。"
     }
+  },
+  {
+    "id": "R033",
+    "title": "共同製作を途中で離れるとき、作りかけの作品と保管箱をどう引き継ぐか",
+    "task": "T-01",
+    "tags": [
+      "保管箱",
+      "途中離脱",
+      "共同製作",
+      "引き継ぎ",
+      "自由製作",
+      "返却",
+      "project-storage"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-04-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Cornell Maker Club｜Project Storage",
+        "url": "https://makerclub.ece.cornell.edu/project-storage/"
+      },
+      {
+        "name": "Princeton Engineering｜Tiger Works Policies and Procedures・Project Storage",
+        "url": "https://engineering.princeton.edu/tiger-works/policies-and-procedures"
+      },
+      {
+        "name": "Virginia Commonwealth University｜Project Storage",
+        "url": "https://egr.vcu.edu/maker-spaces/maker-studio/project-storage/"
+      },
+      {
+        "name": "Virginia Commonwealth University｜Storage Request Form",
+        "url": "https://egr.vcu.edu/media/engineering/images/mne/innovation-shop/VCUCoEGRMakerspaceStorageRequestForm.pdf"
+      }
+    ],
+    "fact": "学生団体には学期ごとの登録例があり、大学の工作施設には30日後の更新と完成時の返却連絡を求める例や、満杯時は更新できない例があります。",
+    "proposal": "参加を休む時点、物の受け渡し、空箱の確認を分けて参加方法の一枚に記す案です。",
+    "limit": "施設の保管条件や処分規定は工房には適用できません。保管場所の有無も未確認です。",
+    "next": "箱札4枚と新規希望の札1枚で、引き継ぎ直後と返却後に渡せる箱数を読み分けられるか試します。",
+    "report": "reports/R033.md",
+    "topic": "運営",
+    "scores": [
+      3,
+      2,
+      3,
+      2,
+      1
+    ],
+    "why": "参加方法をまとめる前に、共同製作を離れる人がいても自由製作に渡せる場所が増えない場合を確認できます。",
+    "links": {
+      "R001": "個人作品を共同展示に出す際、終了後に戻す物と引き継ぐ物を分けます。",
+      "R004": "紙の劇場を例に、舞台と借りた道具の行き先を別々に確かめます。",
+      "R015": "複数の設備を使う企画について、保管場所を次に渡せる条件も比較します。"
+    }
   }
 ]

@@ -40,6 +40,7 @@
 - [R030　紙カムの型紙を別の環境で印刷するとき、縦横の倍率と端の欠けをどう確かめるか](reports/R030.md) · T-05 · 参考資料
 - [R031　同じ部品を並べて印刷するとき、不良が出た位置とノズルが通る順番をどう記録するか](reports/R031.md) · T-04 · 参考資料
 - [R032　紙の橋の折り幅を変えて、荷物が通る道幅と中央のたわみを比べる工作](reports/R032.md) · T-03 · 参考資料
+- [R033　共同製作を途中で離れるとき、作りかけの作品と保管箱をどう引き継ぐか](reports/R033.md) · T-01 · 参考資料
 
 ## R001
 
@@ -744,3 +745,25 @@ T-03 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
 出典　[オーストラリア国立大学｜Paper Bridge Challenge](https://science.anu.edu.au/engagement/science-lab-experiments-home-school/paper-bridge-challenge-science-strong-shapes) / [米国化学会｜The Bookland Bridge](https://www.acs.org/content/dam/acsorg/education/resources/k-8/science-activities/characteristicsofmaterials/building/bookland-bridge-science-for-kids.pdf) / [Science Buddies｜Paper Bridge Design Challenge](https://www.sciencebuddies.org/teacher-resources/lesson-plans/paper-bridge-design) / [Explore Engineering・Engineers Nova Scotia｜Strengthen a paper bridge](https://exploreengineering.ca/engineering-design-challenge-strengthen-paper-bridge) / [Mechanics Research Communications（2020年）｜Mechanics of Paper-Folded Origami: A Cautionary Tale（大学公開原稿、2節）](https://research-information.bris.ac.uk/ws/portalfiles/portal/238792246/Paper_Folded_Origami_A_Cautionary_Tale_Revised.pdf)
 
 検索語　紙の橋 / たわみ / 折り幅 / 道幅 / 折り目 / 荷重 / paper-bridge
+
+## R033
+
+### [共同製作を途中で離れるとき、作りかけの作品と保管箱をどう引き継ぐか](./reports/R033.md)
+
+[関連をたどる](topics/運営.md#r033)
+
+**[詳細レポートを読む](reports/R033.md)**
+
+T-01 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
+
+**資料の内容**　学生団体には学期ごとの登録例があり、大学の工作施設には30日後の更新と完成時の返却連絡を求める例や、満杯時は更新できない例があります。
+
+**工房での応用案**　参加を休む時点、物の受け渡し、空箱の確認を分けて参加方法の一枚に記す案です。
+
+**注意点**　施設の保管条件や処分規定は工房には適用できません。保管場所の有無も未確認です。
+
+**次の検証**　箱札4枚と新規希望の札1枚で、引き継ぎ直後と返却後に渡せる箱数を読み分けられるか試します。
+
+出典　[Cornell Maker Club｜Project Storage](https://makerclub.ece.cornell.edu/project-storage/) / [Princeton Engineering｜Tiger Works Policies and Procedures・Project Storage](https://engineering.princeton.edu/tiger-works/policies-and-procedures) / [Virginia Commonwealth University｜Project Storage](https://egr.vcu.edu/maker-spaces/maker-studio/project-storage/) / [Virginia Commonwealth University｜Storage Request Form](https://egr.vcu.edu/media/engineering/images/mne/innovation-shop/VCUCoEGRMakerspaceStorageRequestForm.pdf)
+
+検索語　保管箱 / 途中離脱 / 共同製作 / 引き継ぎ / 自由製作 / 返却 / project-storage

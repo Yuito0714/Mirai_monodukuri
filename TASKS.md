@@ -4,7 +4,7 @@
 
 | ID | 状態 | 内容 | 完了の目安 | 担当・期限 |
 |---|---|---|---|---|
-| T-01 | 候補 | 参加方法の整理 | [他団体の事例](research/reports/R001.md)を基に自由製作と共同開発の参加・離脱・設備利用の案を1枚にまとめる。[設備の割り当て比較](research/reports/R015.md)は机上の例です。[作者離席時の展示交代](research/reports/R023.md)は未試行です | 未定 |
+| T-01 | 候補 | 参加方法の整理 | [他団体の事例](research/reports/R001.md)を基に自由製作と共同開発の参加・離脱・設備利用の案を1枚にまとめる。[設備の割り当て比較](research/reports/R015.md)は机上の例です。[作者離席時の展示交代](research/reports/R023.md)は未試行です。[途中離脱時の保管箱の引き継ぎ](research/reports/R033.md)は机上案です | 未定 |
 | T-02 | 確認待ち | Aの旋回機構を調査 | [2方式を比較済み](research/reports/R003.md)。[動画の測定案](research/reports/R016.md)は校正前で、[直進の往復試験](research/reports/R021.md)も実機未検証です。[足裏と床の隙間の読み方](research/reports/R028.md)は撮影前です | 未定 |
 | T-03 | 確認待ち | 新規テーマを発案 | [アイデア帳](docs/ideas.md) に[3案と試作方法](research/README.md#r004)を記載済み。追加の[定規の音の工作案](research/reports/R017.md)は未試作です。[影絵の家](research/reports/R024.md)も照明条件を試す段階です。[紙の橋の道幅とたわみ](research/reports/R032.md)は未試作です。採用は未定 | 未定 |
 | T-04 | 候補 | 学祭の実施形式を比較 | 展示・小規模体験・量産の3案を人時、設備時間、体験価値で比較。[原価・納期の試算](research/reports/R008.md)は仮定値。回転軸を使う場合は[検品条件](research/reports/R013.md)を決め、同じ部品を3プレート実測。[不良が集中した場合の印刷枠](research/reports/R025.md)は仮定に基づく比較です。[脚の袋詰めと左右確認](research/reports/R019.md)は紙での比較案です。[固定前の確認図](research/reports/R026.md)も未試行です。[球の道に添える試行記録](research/reports/R029.md)は交代時の比較案です。[造形位置と印刷順の記録](research/reports/R031.md)は実機未検証です | 未定 |
