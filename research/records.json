@@ -1979,5 +1979,57 @@
       "R010": "会場で交換する一区間を、家庭でも比較できる教材の題材にします。",
       "R022": "改訂した教材と旧版の説明が混ざらないかを調べます。"
     }
+  },
+  {
+    "id": "R037",
+    "title": "別のプリンタで作った軸と穴を混ぜて使えるか、袋詰めできる組数をどう数えるか",
+    "task": "T-04",
+    "tags": [
+      "互換性",
+      "軸穴",
+      "選択組立",
+      "プリンタ間差",
+      "直径すきま",
+      "組み合わせ",
+      "最大マッチング",
+      "袋詰め"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-04-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Journal of Manufacturing and Materials Processing（2024）｜A Study of Fit and Friction Force as a Function of the Printing Process for FFF 3D-Printed Piston–Cylinder Assembly",
+        "url": "https://www.mdpi.com/2504-4494/8/6/249"
+      },
+      {
+        "name": "Processes（2023）｜Accuracy of FDM PLA Polymer 3D Printing Technology Based on Tolerance Fields",
+        "url": "https://www.mdpi.com/2227-9717/11/10/2810"
+      },
+      {
+        "name": "SciPy｜maximum_bipartite_matching の定義と計算例",
+        "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.maximum_bipartite_matching.html"
+      }
+    ],
+    "fact": "同じ機械と積層厚でも位置別の試料で直径差が異なりました。別の研究では校正した機械で狙った寸法範囲を達成しています。",
+    "proposal": "2台から軸と穴部品を各2個ずつ取り、全16通りの動作と、個々の部品を重複させずに選べる組数を記録します。",
+    "limit": "直動試験から回転の合格条件は決まりません。同じ部品を繰り返し使うため、16通りを独立した製品の良品率に換算できません。",
+    "next": "紙の2例で最大4組と3組の違いを確かめ、回転と横ずれの条件を決めてから、別の印刷回でも組み替えを試します。",
+    "report": "reports/R037.md",
+    "topic": "生産",
+    "scores": [
+      3,
+      3,
+      2,
+      2,
+      1
+    ],
+    "why": "別の機械で作った予備部品を同じ箱に入れてよいか、相手を指定して袋に入れる必要があるかを検討できます。",
+    "links": {
+      "R008": "複数台で作った在庫のうち、組にできる数量と選別時間を納期に反映します。",
+      "R013": "通過、回転、横ずれの確認を相手ごとに繰り返します。",
+      "R031": "機械の違いと造形台の位置の影響を切り分けます。",
+      "R019": "相手を指定した組が袋詰めや予備交換で崩れないかを確認します。"
+    }
   }
 ]

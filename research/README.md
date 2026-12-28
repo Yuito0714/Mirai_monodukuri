@@ -44,6 +44,7 @@
 - [R034　二足歩行の旋回試験で歩く速さが変わったとき、電池と脚の影響をどう調べるか](reports/R034.md) · T-02 · 参考資料
 - [R035　球の道で見本を片付けた後、影絵でも調べたい条件だけを変えられるか](reports/R035.md) · T-04 · 参考資料
 - [R036　子どもゆめ基金の教材開発で必要な無償提供と利用許諾の範囲（2027年度）](reports/R036.md) · T-06 · 募集終了
+- [R037　別のプリンタで作った軸と穴を混ぜて使えるか、袋詰めできる組数をどう数えるか](reports/R037.md) · T-04 · 参考資料
 
 ## R001
 
@@ -836,3 +837,25 @@ T-06 · 募集終了 · 確認 2026-12-28 · 再確認目安 2027-09-01
 出典　[国立青少年教育振興機構｜令和9年度募集案内 第4章 教材開発・普及活動コース（EPOちゅうごく掲載版）](https://epo-cg.jp/epo/wp-content/uploads/2026/10/R9Guidance_REALL-1.pdf#page=86) / [中国環境パートナーシップオフィス｜令和9年度 子ども向け教材開発・普及活動](https://epo-cg.jp/blog/261202kodomoyume/) / [やまぐち県民活動支援センター｜令和9年度 教材開発・普及活動](https://kenmin.pref.yamaguchi.lg.jp/jyosei/jyosei64468-3/) / [国立青少年教育振興機構｜令和7年度 交付の手引き 教材の普及・利用状況の報告](https://yumekikin.niye.go.jp/wp-content/uploads/2025/04/R7_guidance_teaching.pdf#page=46) / [Creative Commons｜表示 4.0 国際の概要](https://creativecommons.org/licenses/by/4.0/deed.ja) / [Creative Commons｜表示・非営利 4.0 国際の概要](https://creativecommons.org/licenses/by-nc/4.0/deed.ja)
 
 検索語　子どもゆめ基金 / 令和9年度 / 社会教育 / デジタル教材 / 普及活動 / 無償提供 / 利用許諾 / CC BY / 引き継ぎ
+
+## R037
+
+### [別のプリンタで作った軸と穴を混ぜて使えるか、袋詰めできる組数をどう数えるか](./reports/R037.md)
+
+[関連をたどる](topics/生産.md#r037)
+
+**[詳細レポートを読む](reports/R037.md)**
+
+T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
+
+**資料の内容**　同じ機械と積層厚でも位置別の試料で直径差が異なりました。別の研究では校正した機械で狙った寸法範囲を達成しています。
+
+**工房での応用案**　2台から軸と穴部品を各2個ずつ取り、全16通りの動作と、個々の部品を重複させずに選べる組数を記録します。
+
+**注意点**　直動試験から回転の合格条件は決まりません。同じ部品を繰り返し使うため、16通りを独立した製品の良品率に換算できません。
+
+**次の検証**　紙の2例で最大4組と3組の違いを確かめ、回転と横ずれの条件を決めてから、別の印刷回でも組み替えを試します。
+
+出典　[Journal of Manufacturing and Materials Processing（2024）｜A Study of Fit and Friction Force as a Function of the Printing Process for FFF 3D-Printed Piston–Cylinder Assembly](https://www.mdpi.com/2504-4494/8/6/249) / [Processes（2023）｜Accuracy of FDM PLA Polymer 3D Printing Technology Based on Tolerance Fields](https://www.mdpi.com/2227-9717/11/10/2810) / [SciPy｜maximum_bipartite_matching の定義と計算例](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.maximum_bipartite_matching.html)
+
+検索語　互換性 / 軸穴 / 選択組立 / プリンタ間差 / 直径すきま / 組み合わせ / 最大マッチング / 袋詰め
