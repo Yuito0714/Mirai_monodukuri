@@ -1801,5 +1801,63 @@
       "R004": "紙の劇場を例に、舞台と借りた道具の行き先を別々に確かめます。",
       "R015": "複数の設備を使う企画について、保管場所を次に渡せる条件も比較します。"
     }
+  },
+  {
+    "id": "R034",
+    "title": "二足歩行の旋回試験で歩く速さが変わったとき、電池と脚の影響をどう調べるか",
+    "task": "T-02",
+    "tags": [
+      "二足歩行",
+      "旋回",
+      "歩行周期",
+      "電池",
+      "休止時間",
+      "実効抵抗",
+      "トルク",
+      "角速度",
+      "stride",
+      "frequency",
+      "turning",
+      "rate",
+      "duty",
+      "cycle"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-06-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Energizer｜Alkaline Manganese Dioxide Handbook and Application Manual（2018年、図9と断続使用の節）",
+        "url": "https://energizer.com/wp-content/uploads/2023/12/alkaline_appman.pdf#page=8"
+      },
+      {
+        "name": "Pololu｜Micro Metal Gearmotors（2026年2月、Rev 6.2、16ページ）",
+        "url": "https://www.pololu.com/file/0J1487/pololu-micro-metal-gearmotors_rev-6-0.pdf#page=16"
+      },
+      {
+        "name": "Bio-Inspired Design and Dynamic Maneuverability of a Minimally Actuated Six-Legged Robot（2010年、図7〜9）",
+        "url": "https://faculty.washington.edu/sburden/_papers/HooverBurden2010biorob.pdf#page=6"
+      }
+    ],
+    "fact": "アルカリ乾電池は休止の影響を受けます。一定電圧でもモーターの回転数は負荷で変わり、六脚機の実験では歩行周波数と旋回角速度が単純な比例関係を示しませんでした。",
+    "proposal": "右足が再び着くまでを1周期とし、1周期あたりの方位差と1秒あたりの方位差を併記します。",
+    "limit": "動画から電池と脚の負荷の影響は分離できません。現行機の電源と駆動方式は未確認です。",
+    "next": "無改造の8走で右足の境界時刻、休止時間、方位差、前進量、横ずれ、未完走を記録し、方向ごとに休止が偏れば準備手順をそろえます。",
+    "report": "reports/R034.md",
+    "topic": "技術",
+    "scores": [
+      3,
+      2,
+      2,
+      2,
+      1
+    ],
+    "why": "脚を交換する前に、歩く速さだけで旋回の評価が変わる場合を見分ける準備ができます。",
+    "links": {
+      "R003": "旋回機構の左右を替えたときの速度変化も残します。",
+      "R016": "胴体方位の変化を同じ時間区間で読みます。",
+      "R021": "往復8走の順番に休止時間の記録を加えます。",
+      "R028": "右足の隙間が消えたコマから周期を読みます。"
+    }
   }
 ]

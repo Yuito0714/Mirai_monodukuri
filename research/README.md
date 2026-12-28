@@ -41,6 +41,7 @@
 - [R031　同じ部品を並べて印刷するとき、不良が出た位置とノズルが通る順番をどう記録するか](reports/R031.md) · T-04 · 参考資料
 - [R032　紙の橋の折り幅を変えて、荷物が通る道幅と中央のたわみを比べる工作](reports/R032.md) · T-03 · 参考資料
 - [R033　共同製作を途中で離れるとき、作りかけの作品と保管箱をどう引き継ぐか](reports/R033.md) · T-01 · 参考資料
+- [R034　二足歩行の旋回試験で歩く速さが変わったとき、電池と脚の影響をどう調べるか](reports/R034.md) · T-02 · 参考資料
 
 ## R001
 
@@ -767,3 +768,25 @@ T-01 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
 出典　[Cornell Maker Club｜Project Storage](https://makerclub.ece.cornell.edu/project-storage/) / [Princeton Engineering｜Tiger Works Policies and Procedures・Project Storage](https://engineering.princeton.edu/tiger-works/policies-and-procedures) / [Virginia Commonwealth University｜Project Storage](https://egr.vcu.edu/maker-spaces/maker-studio/project-storage/) / [Virginia Commonwealth University｜Storage Request Form](https://egr.vcu.edu/media/engineering/images/mne/innovation-shop/VCUCoEGRMakerspaceStorageRequestForm.pdf)
 
 検索語　保管箱 / 途中離脱 / 共同製作 / 引き継ぎ / 自由製作 / 返却 / project-storage
+
+## R034
+
+### [二足歩行の旋回試験で歩く速さが変わったとき、電池と脚の影響をどう調べるか](./reports/R034.md)
+
+[関連をたどる](topics/技術.md#r034)
+
+**[詳細レポートを読む](reports/R034.md)**
+
+T-02 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
+
+**資料の内容**　アルカリ乾電池は休止の影響を受けます。一定電圧でもモーターの回転数は負荷で変わり、六脚機の実験では歩行周波数と旋回角速度が単純な比例関係を示しませんでした。
+
+**工房での応用案**　右足が再び着くまでを1周期とし、1周期あたりの方位差と1秒あたりの方位差を併記します。
+
+**注意点**　動画から電池と脚の負荷の影響は分離できません。現行機の電源と駆動方式は未確認です。
+
+**次の検証**　無改造の8走で右足の境界時刻、休止時間、方位差、前進量、横ずれ、未完走を記録し、方向ごとに休止が偏れば準備手順をそろえます。
+
+出典　[Energizer｜Alkaline Manganese Dioxide Handbook and Application Manual（2018年、図9と断続使用の節）](https://energizer.com/wp-content/uploads/2023/12/alkaline_appman.pdf#page=8) / [Pololu｜Micro Metal Gearmotors（2026年2月、Rev 6.2、16ページ）](https://www.pololu.com/file/0J1487/pololu-micro-metal-gearmotors_rev-6-0.pdf#page=16) / [Bio-Inspired Design and Dynamic Maneuverability of a Minimally Actuated Six-Legged Robot（2010年、図7〜9）](https://faculty.washington.edu/sburden/_papers/HooverBurden2010biorob.pdf#page=6)
+
+検索語　二足歩行 / 旋回 / 歩行周期 / 電池 / 休止時間 / 実効抵抗 / トルク / 角速度 / stride / frequency / turning / rate / duty / cycle
