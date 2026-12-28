@@ -46,6 +46,7 @@
 - [R036　子どもゆめ基金の教材開発で必要な無償提供と利用許諾の範囲（2027年度）](reports/R036.md) · T-06 · 募集終了
 - [R037　別のプリンタで作った軸と穴を混ぜて使えるか、袋詰めできる組数をどう数えるか](reports/R037.md) · T-04 · 参考資料
 - [R038　球の道の体験で呼び出しを見逃した組が戻ったとき、どこで順番を確認できるか](reports/R038.md) · T-04 · 参考資料
+- [R039　紙カムの人形が途中で止まったときに、受け板の端と縦棒の戻りをどう調べるか](reports/R039.md) · T-05 · 参考資料
 
 ## R001
 
@@ -882,3 +883,25 @@ T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-03-01
 出典　[札幌市青少年科学館｜館内イベントおよび一部展示物の受付方法について](https://www.ssc.slp.or.jp/news/single/74) / [愛知県｜企業向け小冊子の紹介と金融機関での体験談](https://www.pref.aichi.jp/soshiki/shogai/2021disability-welfare-division-booklet.html) / [長浜市｜耳マークカード](https://www.city.nagahama.lg.jp/0000012785.html) / [千葉県｜別冊3 障害のある人に対する情報保障のためのガイドライン（旧資料）](https://www.pref.chiba.lg.jp/shoufuku/shingikai/suishin/giji/documents/07-a3.pdf#page=23) / [千葉県｜ガイドラインの策定・改定の経緯](https://www.pref.chiba.lg.jp/shoufuku/shougai-kurashi/jouhouhoshou/) / [千葉県｜障害のある人の情報保障のためのガイドライン（7ページ）](https://www.pref.chiba.lg.jp/shoufuku/shougai-kurashi/jouhouhoshou/documents/jyouhouhosyounogaidorain.pdf)
 
 検索語　整理券 / 呼び出し / 再表示 / 交代 / 番号札 / 情報保障 / 手招き / 再集合
+
+## R039
+
+### [紙カムの人形が途中で止まったときに、受け板の端と縦棒の戻りをどう調べるか](./reports/R039.md)
+
+[関連をたどる](topics/技術継承.md#r039)
+
+**[詳細レポートを読む](reports/R039.md)**
+
+T-05 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
+
+**資料の内容**　科学館は受け板の重さと縦棒の案内を調整しています。授業例には横揺れもあり、機械設計の講義では平らな受け板の幅を接触点の移動範囲から求めます。
+
+**工房での応用案**　円板が最も高い位置と低い位置に加え、その中間で受け板の両端を観察し、円板を外して縦棒が自重で戻るか調べます。
+
+**注意点**　接触点の計算は水平な平板と真円を仮定しています。端に当たっても停止するとは限らず、紙のたわみや摩擦は実物での確認が必要です。
+
+**次の検証**　基準機で正常、案内の傾き、受け板の横ずれを各1回準備し、別の作り手が最初に選んだ確認と復旧後の動きを記録します。
+
+出典　[Exploratorium｜Cardboard Automata（4～6、9ページ）](https://www.exploratorium.edu/sites/default/files/tinkering/files/Instructions/cardboard_automata_guide_final_screen.pdf) / [Exploratorium｜Automata Examples（2014年8月19日）](https://www.exploratorium.edu/tinkering/blog/2014/08/19/automata-examples) / [IngridScience｜Automaton – cardboard and foam machine](https://www.ingridscience.ca/node/575) / [Union College｜MER312 Cam Followers, Determining Face Width（21ページ）](https://rbb.union.edu/courses/mer312/content/data/Lectures/MER312%20L25%20CAM%20Followers%20-%20update.pdf#page=21)
+
+検索語　紙カム / 復旧 / 故障例 / 平面従動節 / 受け板 / 接触点 / face width / troubleshooting

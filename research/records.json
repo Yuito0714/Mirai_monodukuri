@@ -2095,5 +2095,60 @@
       "R014": "組を呼ぶ合図と、同じ組の二人が役割を替える合図を区別します。",
       "R029": "前の組が試行記録を置き終わる前に次の組を案内しないようにします。"
     }
+  },
+  {
+    "id": "R039",
+    "title": "紙カムの人形が途中で止まったときに、受け板の端と縦棒の戻りをどう調べるか",
+    "task": "T-05",
+    "tags": [
+      "紙カム",
+      "復旧",
+      "故障例",
+      "平面従動節",
+      "受け板",
+      "接触点",
+      "face width",
+      "troubleshooting"
+    ],
+    "checked": "2026-12-28",
+    "review": "2027-06-01",
+    "status": "参考資料",
+    "sources": [
+      {
+        "name": "Exploratorium｜Cardboard Automata（4～6、9ページ）",
+        "url": "https://www.exploratorium.edu/sites/default/files/tinkering/files/Instructions/cardboard_automata_guide_final_screen.pdf"
+      },
+      {
+        "name": "Exploratorium｜Automata Examples（2014年8月19日）",
+        "url": "https://www.exploratorium.edu/tinkering/blog/2014/08/19/automata-examples"
+      },
+      {
+        "name": "IngridScience｜Automaton – cardboard and foam machine",
+        "url": "https://www.ingridscience.ca/node/575"
+      },
+      {
+        "name": "Union College｜MER312 Cam Followers, Determining Face Width（21ページ）",
+        "url": "https://rbb.union.edu/courses/mer312/content/data/Lectures/MER312%20L25%20CAM%20Followers%20-%20update.pdf#page=21"
+      }
+    ],
+    "fact": "科学館は受け板の重さと縦棒の案内を調整しています。授業例には横揺れもあり、機械設計の講義では平らな受け板の幅を接触点の移動範囲から求めます。",
+    "proposal": "円板が最も高い位置と低い位置に加え、その中間で受け板の両端を観察し、円板を外して縦棒が自重で戻るか調べます。",
+    "limit": "接触点の計算は水平な平板と真円を仮定しています。端に当たっても停止するとは限らず、紙のたわみや摩擦は実物での確認が必要です。",
+    "next": "基準機で正常、案内の傾き、受け板の横ずれを各1回準備し、別の作り手が最初に選んだ確認と復旧後の動きを記録します。",
+    "report": "reports/R039.md",
+    "topic": "技術継承",
+    "scores": [
+      3,
+      2,
+      2,
+      2,
+      1
+    ],
+    "why": "引き継ぎ用の図にどの角度の絵を載せるか、上下の端だけを見ると見落とす接触から検討できます。",
+    "links": {
+      "R012": "組立時の自重試験を、完成後に止まった場所の切り分けにも使います。",
+      "R004": "円板を交換した際に、回数を比べる前に受け板との接触を調べます。",
+      "R023": "展示交代時に観察だけで止める範囲と、作り手が調整する範囲を分けます。"
+    }
   }
 ]
