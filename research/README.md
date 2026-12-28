@@ -48,6 +48,7 @@
 - [R038　球の道の体験で呼び出しを見逃した組が戻ったとき、どこで順番を確認できるか](reports/R038.md) · T-04 · 参考資料
 - [R039　紙カムの人形が途中で止まったときに、受け板の端と縦棒の戻りをどう調べるか](reports/R039.md) · T-05 · 参考資料
 - [R040　紙ヘリコプターを落とす高さで、最初の一回転と着地までの時間はどう変わるか](reports/R040.md) · T-03 · 参考資料
+- [R041　共用3Dプリンタの予約を延ばせるか、次の人に渡せる時刻をどう見積もるか](reports/R041.md) · T-01 · 参考資料
 
 ## R001
 
@@ -928,3 +929,25 @@ T-03 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
 出典　[NASA JPL｜Make a Paper Mars Helicopter（2024年10月15日更新）](https://www.jpl.nasa.gov/edu/resources/project/make-a-paper-mars-helicopter-2/) / [MIT｜10.10 Homework 13 and 14（1ページ）](https://web.mit.edu/10.10/www/fa02/Problems/homework13_14.pdf) / [Journal of Quality Technology｜Dimensional Analysis and Its Applications in Statistics（2014年、PDF 8～11ページ）](https://www.stat.purdue.edu/~dkjlin/documents/publications/2014/2014_JQT_1.pdf) / [Materials Today: Proceedings｜Experimental investigation to understand robust design with paper helicopter（公開抜粋）](https://www.sciencedirect.com/science/article/abs/pii/S2214785322063714)
 
 検索語　紙ヘリコプター / 自動回転 / 落下時間 / 回転数 / 終端速度 / paper helicopter / 高さ
+
+## R041
+
+### [共用3Dプリンタの予約を延ばせるか、次の人に渡せる時刻をどう見積もるか](./reports/R041.md)
+
+[関連をたどる](topics/運営.md#r041)
+
+**[詳細レポートを読む](reports/R041.md)**
+
+T-01 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-03-01
+
+**資料の内容**　多摩美術大学は出力前後に各20分を見込み、一定の条件で次の人が作品を台ごと移すことを認めています。旭川市は空きがあれば延長できますが、作品を工作室に残せません。
+
+**工房での応用案**　印刷を始める前に、片付けを終えて次の人に渡せる時刻を計算し、後続予約と利用終了の早い方に収まるか確かめます。
+
+**注意点**　回収前に機械を空けられるかは、移動の許可と代わりの造形台の有無に左右されます。20分は工房での実測値ではありません。
+
+**次の検証**　紙の4条件で、次の予約が120分後と140分後の場合に延長を相談できるかを判定し、機械を渡せる時刻と作品の回収時刻を照合します。
+
+出典　[多摩美術大学 TAMALABO｜3.FFF方式・セルフ利用（第17節）](https://sites.google.com/tamabi.ac.jp/csc-tamalabo/what-you-can-do/machines/3d%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%83%BC/%E6%A9%9F%E6%9D%90%E5%88%A9%E7%94%A8%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB/3-fff%E6%96%B9%E5%BC%8F%E3%82%BB%E3%83%AB%E3%83%95%E5%88%A9%E7%94%A8) / [旭川市｜テック・ラボ オープンラボ（機器利用）](https://www.city.asahikawa.hokkaido.jp/science/06/d073852.html) / [旭川市｜テック・ラボ利用規約（2021年10月1日、2ページ）](https://www.city.asahikawa.hokkaido.jp/science/06/d073852_d/fil/kiyaku.pdf) / [ヴァンター市｜Värkkäämö workshop（2024年5月30日）](https://www.vantaa.fi/en/topical/article/varkkaamo-workshop)
+
+検索語　運営 / 自由製作 / 共同開発 / 予約延長 / 共用3Dプリンタ / 引き渡し / 片付け / プレート / 回収 / TAMALABO / next reservation
