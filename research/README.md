@@ -39,6 +39,7 @@
 - [R029　球の道を次の組に渡すとき、実物に直前2回の記録を添えるか](reports/R029.md) · T-04 · 参考資料
 - [R030　紙カムの型紙を別の環境で印刷するとき、縦横の倍率と端の欠けをどう確かめるか](reports/R030.md) · T-05 · 参考資料
 - [R031　同じ部品を並べて印刷するとき、不良が出た位置とノズルが通る順番をどう記録するか](reports/R031.md) · T-04 · 参考資料
+- [R032　紙の橋の折り幅を変えて、荷物が通る道幅と中央のたわみを比べる工作](reports/R032.md) · T-03 · 参考資料
 
 ## R001
 
@@ -721,3 +722,25 @@ T-04 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-04-01
 出典　[Applied Sciences（2024）｜Effect of the Printing Scenario on the Dimensional Accuracy and the Tensile Strength of Different Colored PLA Specimens Produced by Fused Deposition Modeling](https://www.mdpi.com/2076-3417/14/17/7642) / [NIST/SEMATECH｜5.3.3.2. Randomized block designs](https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm)
 
 検索語　造形位置 / 配置図 / 印刷順 / ノズル / 軸穴 / プレート / ブロック化 / PLA / specimen position
+
+## R032
+
+### [紙の橋の折り幅を変えて、荷物が通る道幅と中央のたわみを比べる工作](./reports/R032.md)
+
+[関連をたどる](topics/教材.md#r032)
+
+**[詳細レポートを読む](reports/R032.md)**
+
+T-03 · 参考資料 · 確認 2026-12-28 · 再確認目安 2027-06-01
+
+**資料の内容**　紙橋の教材には中央に硬貨を載せる例と端から並べる例があります。厚紙の実験では折り目の戻り方が開閉の履歴で変わりました。
+
+**工房での応用案**　幅100 mmの紙の左右を立て、幅70 mmの厚紙が通る橋で、同じ箱を中央に置いたときのたわみを比べます。
+
+**注意点**　厚紙の折り目の実験からコピー用紙の橋のたわみや最大荷重は求められません。側面だけでは底のくぼみを見落とします。
+
+**次の検証**　片側5 mmと15 mmで各3枚を新しい紙で作り、通行幅、箱を置く前後の左右の高さ、端のずれを確認します。
+
+出典　[オーストラリア国立大学｜Paper Bridge Challenge](https://science.anu.edu.au/engagement/science-lab-experiments-home-school/paper-bridge-challenge-science-strong-shapes) / [米国化学会｜The Bookland Bridge](https://www.acs.org/content/dam/acsorg/education/resources/k-8/science-activities/characteristicsofmaterials/building/bookland-bridge-science-for-kids.pdf) / [Science Buddies｜Paper Bridge Design Challenge](https://www.sciencebuddies.org/teacher-resources/lesson-plans/paper-bridge-design) / [Explore Engineering・Engineers Nova Scotia｜Strengthen a paper bridge](https://exploreengineering.ca/engineering-design-challenge-strengthen-paper-bridge) / [Mechanics Research Communications（2020年）｜Mechanics of Paper-Folded Origami: A Cautionary Tale（大学公開原稿、2節）](https://research-information.bris.ac.uk/ws/portalfiles/portal/238792246/Paper_Folded_Origami_A_Cautionary_Tale_Revised.pdf)
+
+検索語　紙の橋 / たわみ / 折り幅 / 道幅 / 折り目 / 荷重 / paper-bridge
